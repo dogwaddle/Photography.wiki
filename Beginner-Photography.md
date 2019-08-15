@@ -13,11 +13,16 @@ Communicates going from Cave Paintings --> Drawings --> Formal Paintings --> Pho
 ### The Body
 ### Accessories
 
+## Operating the Camera
+So I'm out here shooting this little pile of rocks. I feel I have a solid understanding of my camera, so lets get started. Oh crap, I don't know how to use camera. _**cut back to me sitting at table**_
+
 ***
 ## Shooting - Who, What, Where, When, Why
 Deciding on what you want to photograph and strategies involved. 
-## Understanding the Camera in the Wild
 
+
+## Understanding the Camera in the Wild
+What can go wrong? :/
 
 ***
 

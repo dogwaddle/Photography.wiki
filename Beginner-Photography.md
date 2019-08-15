@@ -2,8 +2,19 @@
 
 A good way to frame the series would be to walk someone through the photography process, but from a surface level perspective. You get into everything you need to know, than in the intermediate series, you start to dive into all the different sub genres of photography.
 
+## How Photography Work
+## Major Components of the Camera
+***
+## Shooting - Who, What, Where, When, Why
+Deciding on what you want to photograph and strategies involved. 
+## Understanding the Camera in the Wild
 
 
+***
+
+
+## Post Production
+This about editing the photos, don't go into printing
 ***
 ## The Art of Photography
 

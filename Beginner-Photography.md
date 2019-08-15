@@ -2,8 +2,17 @@
 
 A good way to frame the series would be to walk someone through the photography process, but from a surface level perspective. You get into everything you need to know, than in the intermediate series, you start to dive into all the different sub genres of photography.
 
-## How Photography Work
+## How Photography Works
+### A Little bit of History
+Communicates going from Cave Paintings --> Drawings --> Formal Paintings --> Photography --> Videography --> Video Games? --> VR Experiences --> Direct to Brain Downloads(The Matrix). Also why photography? Briefly talk about our strong visiospatial memory and how that makes visual stories important. Also known as why not just read a book. 
+
+### What is a picture
+
 ## Major Components of the Camera
+### The Camera Lens
+### The Body
+### Accessories
+
 ***
 ## Shooting - Who, What, Where, When, Why
 Deciding on what you want to photograph and strategies involved. 
@@ -17,6 +26,8 @@ Deciding on what you want to photograph and strategies involved.
 This about editing the photos, don't go into printing
 ***
 ## The Art of Photography
+### Breaking Down an Image 
+### Play of Light
 ### Composition
 ### Color
 ### Art and the Lens

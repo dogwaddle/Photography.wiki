@@ -2,6 +2,6 @@ Welcome to the Photography wiki!
 
 # [Contents](https://github.com/dogwaddle/Photography/wiki/Contents)
 
-## Research
+## Research(https://github.com/dogwaddle/Photography/wiki/Photography-Research)
 
-## Beginners Page 
+## [Beginner Photography](https://github.com/dogwaddle/Photography/wiki/Beginner-Photography)

@@ -1,4 +1,4 @@
-# Landscape Philosophies
+# My Landscape Philosophy
 
 ## Capturing the Intimate vs the Majestic
 * Example of capturing the intimate would definitely be Ben Horne

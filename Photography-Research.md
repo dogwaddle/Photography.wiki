@@ -9,25 +9,26 @@
 7. Digital Photography: An Introduction by Tom Ang
 
 # Intermediate Photography
+
 ## Genre Books
+
 ## Art of Photography Books
+1. Understanding Color in Photography by Bryan Peterson _**iBooks**_
+
 ## General Technique Books
 1. David Busch's Mastering Digital Photography(might be a beginner book, research) _**iBooks**_
-### iBooks
-1. David Busch's Mastering Digital Photography(might be a beginner book, research)
-2. Understanding Color in Photography by Bryan Peterson
-
-### Kindle
-1. Understanding, Exposure by Bryan Peterson
-2. Advancing Your Photography: A Handbook for Creating Photos You'll Love
+2. Understanding, Exposure by Bryan Peterson _**Kindle**_
+3. Advancing Your Photography: A Handbook for Creating Photos You'll Love _**Kindle**_
 
 # Advanced Photography
-### iBooks
-1. The Complete Photo Guide to Framing
+### Printing
+1. The Complete Photo Guide to Framing _**iBooks**_
 
-### Kindle
-1. VisionMongers: Making a Life and Living in Photography(Voices that Matter)
-2. Digital Cinematography: Fundamentals, Tools, Techniques, and Workflows by David, Stump
+### Business & the Larger Picture
+1. VisionMongers: Making a Life and Living in Photography(Voices that Matter) _**kindle**_
+
+### Improving and Other Areas
+1. Digital Cinematography: Fundamentals, Tools, Techniques, and Workflows by David, Stump _**kindle**_
 
 ### Online
 1. Study Favorite Photographers: Thomas Heaton, Dave Morrow, Joey L

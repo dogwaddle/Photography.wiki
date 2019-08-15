@@ -24,3 +24,6 @@
 ## Kindle
 1. VisionMongers: Making a Life and Living in Photography(Voices that Matter)
 2. Digital Cinematography: Fundamentals, Tools, Techniques, and Workflows by David, Stump
+
+## Online
+1. Study Favorite Photographers: Thomas Heaton, Dave Morrow, Joey L

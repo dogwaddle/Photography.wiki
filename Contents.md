@@ -1,4 +1,4 @@
-# Beginner Photography
+# [Beginner Photography](https://github.com/dogwaddle/Photography/wiki/Beginner-Photography)
 
 # Intermediate Photography
 

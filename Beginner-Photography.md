@@ -17,7 +17,9 @@ Deciding on what you want to photograph and strategies involved.
 This about editing the photos, don't go into printing
 ***
 ## The Art of Photography
-
+### Composition
+### Color
+### Art and the Lens
 ## Genres
 Give an overview of some of the major genres of photography but don't go into that much detail about them. You just want to let them know how people structure photography.
 ### People

@@ -1,0 +1,2 @@
+## Rule of Thumb
+Photographic Quality(at an arms length viewing distance) - requires that the print resolution should not be less than 300 DPI. Still acceptable quality requires that print resolution should not be less than 150 DPI. 

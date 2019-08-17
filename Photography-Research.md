@@ -10,7 +10,7 @@
 
 # Intermediate Photography
 
-## Genre Books
+## [Genre Books](https://github.com/dogwaddle/Photography/wiki/Genre-Books)
 
 ## Art of Photography Books
 1. Understanding Color in Photography by Bryan Peterson _**iBooks**_
@@ -24,6 +24,8 @@ Book by Bruce Barnbaum
 1. David Busch's Mastering Digital Photography(might be a beginner book, research) _**iBooks**_
 2. Understanding, Exposure by Bryan Peterson _**Kindle**_
 3. Advancing Your Photography: A Handbook for Creating Photos You'll Love _**Kindle**_
+4. 
+5. 
 
 # Advanced Photography
 ### Printing

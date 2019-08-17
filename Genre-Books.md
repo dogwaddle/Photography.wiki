@@ -6,6 +6,7 @@
 ## Family Photography
 ## Boudoir Photography
 ## Pet Photography
+## Sports Photography
 
 # Places
 ## Travel Photography

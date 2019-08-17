@@ -14,6 +14,11 @@
 
 ## Art of Photography Books
 1. Understanding Color in Photography by Bryan Peterson _**iBooks**_
+2. The Art of Photography: A Personal Approach to Artistic Expression
+Book by Bruce Barnbaum
+3. The Photographer's Eye: Composition and Design for Better Digital Photo by Michael Freeman
+4. The Photographer's Mind: Creative Thinking for Better Digital Photos by Michael Freeman
+5. Learning to See Creatively: Design, Color & Composition in Photography by Bryan Peterson
 
 ## General Technique Books
 1. David Busch's Mastering Digital Photography(might be a beginner book, research) _**iBooks**_

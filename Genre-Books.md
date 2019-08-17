@@ -20,9 +20,31 @@
 ## Seascape Photography
 ## Architectural Photography
 # Things
+## Abstract Photography
+## Product Photography
+## Food Photography
+## Macro Photography
+## Fashion Photography
+## Still-Life Photography
 
 # Commercial
+## Wedding Photography
+## Photojournalism
+## Event Photography
+## Editorial Photography
+## Real Estate Photography
 
 # Techniques
+## Infared Photography
+## Time-Lapse Photography
+## Black & White Photography
+## Composite Photography
+## Drone Photography
+## Long Exposure Photography
 
 # Other
+## Street Photography
+## Documentary Photography
+## Minimalist Photography
+## Night Photography
+## Fine Art Photography

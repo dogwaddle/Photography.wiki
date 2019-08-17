@@ -1,2 +1,18 @@
+# People
+## Portraiture Photography
+### Newborn Photography
+## Lifestyle Photography
+## Candid Photography
+## Family Photography
+## Boudoir Photography
+## Pet Photography
 
-## How you break up the genres mindmap
+# Places
+
+# Things
+
+# Commercial
+
+# Techniques
+
+# Other

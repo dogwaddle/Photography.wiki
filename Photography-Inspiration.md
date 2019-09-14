@@ -97,6 +97,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
 * [David duChemin](https://davidduchemin.com/) / The Soul of the Camera: The Photographer's Place in Picture-Making
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
+* [Amos Chapple](http://www.amoschapplephoto.com/)
 
 ### Type B
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel

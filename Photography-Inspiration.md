@@ -134,6 +134,20 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)
 
+### Folks From Reddits
+*[ph0tora](www.rportelli.com)
+* [iamthetophergopher](www.chrhunterphoto.com)
+* [subcriminal](www.kriswood.uk)
+* [Kalanrobb](www.kalanrobb.com)
+* [bobbyphotog](bobbyellisphotos.net)
+* [evanstonephotography](evanstonephotography.com)
+* [random_photographer](www.axp.photography)
+* [clondon](http://clondon.me)
+* [polaris-14](adhika.photoshelter.com)
+* [pickle_mic](www.miguelamontana.com)
+
+
+
 ### Photography people reccomend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)
 * [Russ Barnes](www.russbarnes.co.uk)

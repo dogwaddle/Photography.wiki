@@ -26,7 +26,6 @@
       * National Audubon Society Guide to Landscape Photography(2nd edition) by Tim Fitzharris
       * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski 
     * **Learning Websites** - Dave Morrow Blog / 
-    * **Inspirations** - Ansel Adams / Thomas Heaton / Glenn Ketchum / Galen Rowell / Ben Horne(great website) / Marc Adamus / Rodney Lough Jr / Alexandre Deschaumes / Clyde Butcher(Large Format) / Franco Fontana (Minimalist)
   * Wildlife Photography
     * Bird Photography
       * **Books**
@@ -34,23 +33,19 @@
         * Nature and Landscape Photography by Martin Borg
         * Successful Nature Photographs and How to Create Them by William Bitman
       * **Learning Websites** - put stuff here
-      * **Inspirations** - put stuff here
     * Others
       * **Books** - put stuff here
       * **Learning Websites** - put stuff here
-      * **Inspirations** - put stuff here
 * Astrophotography
   * General Astrophotography
   * Star Trails 
     * **Books**
       * The Definitive Guide to Shooting Hypnotic Star Trails
     * **Learning Websites** - put stuff here
-    * **Inspirations** - put stuff here
   * Milky Way Photography
     * **Books**
       * PhotoPills: How to Shoot Truly Contagious Milky Way Pictures
     * **Learning Websites** - put stuff here
-    * **Inspirations** - put stuff here
 ***
 ### People
   * Portrait Photography
@@ -109,7 +104,6 @@ Digital Wedding Photographers
 ***
     * **Books** - put stuff here
     * **Learning Websites** - put stuff here
-    * **Inspirations** - put stuff here
 ***
 ## General Components
 ### Lighting

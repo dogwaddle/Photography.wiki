@@ -91,7 +91,6 @@
       * Lighting
         * **Books**
           * Lighting Techniques for Photographing Model Portfolios: Strategies for Digital Photographers
-
   * Group Photography
     * Family Photography
     * Event Photography
@@ -108,9 +107,7 @@ Digital Wedding Photographers
                * Master Lighting Guide for Wedding Photographers
       * Conventions / Parties / other?
   * Sports Photography
-***
-    * **Books** - put stuff here
-    * **Learning Websites** - put stuff here
+
 ***
 ## General Components
 ### Lighting

@@ -32,7 +32,8 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
  * [Marc Adamus](https://www.marcadamus.com/)
  * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories
 * [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes
-* [Ted Gore](http://www.tedgorecreative.com/recentwork) 
+* [Ted Gore](http://www.tedgorecreative.com/recentwork)
+* [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
@@ -90,10 +91,17 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Jan Garup](https://jangrarup.photoshelter.com/)
 * [Pete Souza](https://www.petesouza.com/)
 
-### Travel Photography
+## Travel Photography
+### Type A
 * [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
 * [David duChemin](https://davidduchemin.com/) / The Soul of the Camera: The Photographer's Place in Picture-Making
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
+
+### Type B
+* [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel
+* [Chris Wiewiora](http://www.crispyscapes.com/) - landscape and travel
+* [Bobby Johsi](www.bobbyjoshi.com) - very active on Instagram
+* [Daniel Tran](https://danieltranphotography.com/gallery/) 
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
@@ -106,8 +114,9 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Victoria Sambunaris](https://www.victoriasambunaris.com/f3fp0hn2uo40muigm435lklfjqoi0n) / [instagram](https://www.instagram.com/victoriasambunaris/) / Taxonomy of a Landscape
 * [Alec Sloth](https://alecsoth.com/photography/) / Sleeping by the Mississippi 
 
-### Exploration
- Editorial Photography
+### Editorial Photography
+* [Peter Eastway](https://www.petereastway.com/about.html)
+
 *** 
 ### Fine Art Photography
 * [Wim Wenders](http://www.wim-wenders.com/photo/written-in-the-west/) / Written in the West 
@@ -121,3 +130,5 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)
 
+### Photography That I'm not a Fan of and don't know Why
+* [Ken Duncan](https://kenduncan.com/)

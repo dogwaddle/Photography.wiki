@@ -4,6 +4,8 @@
 * Joey L
 * [Simona Smrckova](https://www.simsfoto.com/)
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
+* [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
+
 ### Pet Photography
 ### Explorations
 Boudoir Photography / Professional Photography(Headshots) / Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography

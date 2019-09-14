@@ -62,6 +62,7 @@ Pet Photography / Boudoir Photography
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
  * [Alex Burke](https://www.alexburkephoto.com/panoramas) 
  * [David Ward](http://www.into-the-light.com)
+ * [Mikko Lagerstedt](https://www.mikkolagerstedt.com/galleries) - he verges on going into the type of photography I don't like, but on quick glance there is something I like about his work. 
 
 ### Wildlife Photography
 **Generally Speaking**

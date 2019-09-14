@@ -132,5 +132,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)
 
-### Photography That I'm not a Fan of and don't know Why
+### Photography people reccomend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)
+* [Russ Barnes](www.russbarnes.co.uk)
+

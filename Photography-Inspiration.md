@@ -14,6 +14,8 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 **Long time Photographers**
  * [Galen Rowell](http://www.mountainlight.com/)
+ * [Clyde Butcher(Large Format)](www.clydebutcher.com)
+ * [Franco Fontana (Minimalist)](http://francofontanaphotographer.com/)
 
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/)
@@ -28,8 +30,6 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 **Uncategorized**
  * [Thomas Heaton](https://thomasheaton.co.uk/)
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
- * [Clyde Butcher(Large Format)](www.clydebutcher.com)
- * Franco Fontana (Minimalist)
 
 ### Wildlife Photography
 ### Explorations

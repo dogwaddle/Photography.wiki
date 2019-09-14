@@ -67,5 +67,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
 
+### Documentary Photography 
+* [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
 ### Exploration
-Travel Photography / Street Photography / Photojournalism / Documentary Photography / Editorial Photography
+ Editorial Photography

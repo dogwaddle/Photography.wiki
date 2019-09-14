@@ -101,30 +101,30 @@ Digital Wedding Photographers
 ## General Components
 ### Lighting
 * General
-  **Books**
-    * Beginner’s Guide to Photographic Lighting
-    * ABCs of Beautiful Light A Complete Course in Lighting for Photographers
-    * Michael Freeman’s Perfect Exposure
-    * Understanding Exposure by Bryan Peterson
-    * Bryan Peterson’s Exposure Solutions The Most Common Exposure Problems and How to Solve Them by Bryan Peterson
-    * Light, Science, and Magic by Fil Hunter
-    * The Best of Photographic Lighting: Techniques and Images for Digital Photographers
+  * **Books**
+      * Beginner’s Guide to Photographic Lighting
+      * ABCs of Beautiful Light A Complete Course in Lighting for Photographers
+      * Michael Freeman’s Perfect Exposure
+      * Understanding Exposure by Bryan Peterson
+      * Bryan Peterson’s Exposure Solutions The Most Common Exposure Problems and How to Solve Them by Bryan Peterson
+      * Light, Science, and Magic by Fil Hunter
+      * The Best of Photographic Lighting: Techniques and Images for Digital Photographers
 * SpeedLights
-  **Books**
+  * **Books**
     * Shoot to Thrill: Speedlight Flash Techniques for Photographs
     * The Speedlight Studio: Professional Portraits with Portable Flash
     * Speedliter's Handbook by Syl Arena
     * Hot Shoe Diaries and the moment it clicks by Joe McNally
 * Natural Light
-  **Books**
+  * **Books**
     * Available Light: Photographic Techniques for Using Existing Light Sources
 * Studio Lighting
-  **Books**
+  * **Books**
     * Softbox Lighting Techniques for Professional Photographers
     * Minimalist Lighting: Professional Techniques for Studio Photography
     * Christopher Grey’s Studio Lighting Techniques for Photography: Tricks of the Trade for Professional Digital Photographers
 * Location Lighting
-  **Books**
+  * **Books**
     * Minimalist Lighting: Professional Techniques for Location Photography
     * Available Light: Photographic Techniques for Using Existing Light Sources
 ***

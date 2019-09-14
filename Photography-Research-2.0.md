@@ -16,14 +16,28 @@
     * **Inspirations** - put stuff here
   * Wildlife Photography
     * Bird Photography
-      * **Books** - put stuff here
+      * **Books**
+        * John Shaw's Guide to Digital Nature Photography
+        * Nature and Landscape Photography by Martin Borg
+        * Successful Nature Photographs and How to Create Them by William Bitman
       * **Learning Websites** - put stuff here
       * **Inspirations** - put stuff here
     * Others
       * **Books** - put stuff here
       * **Learning Websites** - put stuff here
       * **Inspirations** - put stuff here
-
+* Astrophotography
+  * General Astrophotography
+  * Star Trails 
+    * **Books**
+      * The Definitive Guide to Shooting Hypnotic Star Trails
+    * **Learning Websites** - put stuff here
+    * **Inspirations** - put stuff here
+  * Milky Way Photography
+    * **Books**
+      * PhotoPills: How to Shoot Truly Contagious Milky Way Pictures
+    * **Learning Websites** - put stuff here
+    * **Inspirations** - put stuff here
 ***
     * **Books** - put stuff here
     * **Learning Websites** - put stuff here
@@ -31,6 +45,7 @@
 ***
 ### Unsure
 * Galen Rowell’s Vision: The Art of Adventure Photography
+* The Complete Photographer by Tom Ang
 ***
 ### People
   * Portrait Photography
@@ -54,14 +69,10 @@
   * Landscape Photography
     * Seascape Photography
     * Tourism Photography
-  * Wildlife Photography
-    * Bird Photography
 * Civilization Photography
   * Cityscape Photography
   * Architectural Photography
   * Real Estate Photography
-* Astrophotography
-  * Milky Way Photography
 
 ### Things
 * Abstract Photography

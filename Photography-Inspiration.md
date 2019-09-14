@@ -5,6 +5,7 @@
 * [Simona Smrckova](https://www.simsfoto.com/)
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 * [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
+* [Bryan Schutmaat](http://www.bryanschutmaat.com/portraits) - need to look more into him, he may be more documentary 
 
 ### Pet Photography
 ### Explorations

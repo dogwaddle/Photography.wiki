@@ -20,6 +20,7 @@ Pet Photography / Boudoir Photography / Professional Photography(Headshots)
 ## Nature Photography
 ### Landscape & Wildlife
 * [Jack Dykinga](https://www.dykinga.com/browse)
+* [Paul Wakefield](https://www.paulwakefield.co.uk/home&l=true?expandable=200) - his website was annoying, so this might be wrong category for him
 
 ### Landscape Photography
 

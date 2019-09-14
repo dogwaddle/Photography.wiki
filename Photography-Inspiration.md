@@ -14,6 +14,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 **My Favorites**
  * [Ansel Adams](http://anseladams.com/)
+ * [Edward Burtynsky](https://www.edwardburtynsky.com/) 
 
 **Long time Photographers**
  * [Galen Rowell](http://www.mountainlight.com/)
@@ -30,6 +31,8 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
  * [Chris Burkard](https://www.chrisburkard.com/Stills/Landscape/) / [instagram](https://www.instagram.com/chrisburkard/)
+* [Daniel Kordan](http://danielkordan.com/gallery/)
+* [Joe Cornish](http://www.joecornishphotographer.com/gallery-category/homeland/)
 
 **Uncategorized**
  * [Thomas Heaton](https://thomasheaton.co.uk/)

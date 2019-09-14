@@ -17,16 +17,20 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/)
+
 **Melodramatic Landscapes**
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
  * [Marc Adamus](https://www.marcadamus.com/)
+
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
+
 **Uncategorized**
  * [Thomas Heaton](https://thomasheaton.co.uk/)
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
  * [Clyde Butcher(Large Format)](www.clydebutcher.com)
  * Franco Fontana (Minimalist)
+
 ### Wildlife Photography
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography

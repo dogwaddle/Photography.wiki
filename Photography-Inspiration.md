@@ -41,6 +41,8 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 *** Bird Photography**
 
+### Urban Landscapes
+* [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography
 

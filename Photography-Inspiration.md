@@ -43,6 +43,9 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 ### Urban Landscapes
 * [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
+
+### Architectural Photography
+
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography
 
@@ -66,9 +69,18 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
+* [Langdon Clay](https://langdonclay.com/) / Cars
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
+* [Joel Sternfeld](https://www.joelsternfeld.net/) / American Prospects
 
 ### Exploration
  Editorial Photography
+*** 
+### Fine Art Photography
+* [Wim Wenders](http://www.wim-wenders.com/photo/written-in-the-west/) / Written in the West 
+* [Karin Apollonia Muller](http://karinapolloniamueller.com/) / Angels in Fall
+
+
+### Uncategorized

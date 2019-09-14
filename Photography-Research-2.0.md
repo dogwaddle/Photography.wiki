@@ -144,16 +144,25 @@ Digital Wedding Photographers
 ***
 # Advanced Photography
 ### Business of Photography
-* VisionMongers: Making a Life and a Living in Photography
-* Best Business Practices for Photographers by John Harrington (3rd edition) 
-* Photographers Market 2018: How and where to sell your photography 
-* The Photographer’s Pricing System by Alicia Caine
-* Sell & Re-sell your Photos by Rohn Engh & Mikael Karlsson
-* More Best Business Practices for Photographers by John Harrington
-* The Photographer’s Guide to Marketing and Self Promotion by Maria Piscopo
-* How to Photography and Market Houses to Sell Fast
-* Licensing Photography
-
+* **Books**
+  * VisionMongers: Making a Life and a Living in Photography
+  * Best Business Practices for Photographers by John Harrington (3rd edition) 
+  * Photographers Market 2018: How and where to sell your photography 
+  * The Photographer’s Pricing System by Alicia Caine
+  * Sell & Re-sell your Photos by Rohn Engh & Mikael Karlsson
+  * More Best Business Practices for Photographers by John Harrington
+  * The Photographer’s Guide to Marketing and Self Promotion by Maria Piscopo
+  * How to Photography and Market Houses to Sell Fast
+  * Licensing Photography
+### Storytelling in Photography
+* **Books**
+  * Storytelling with Photographs: How to create a Photo Essay - Anne Darling
+### Improving Photography
+* **Books**
+  * The Visual Toolbox: 60 Lessons for Stronger Photographs(Voices that Matter)
+  * Advancing Your Photography: A Handbook for Creating Photos You’ll Love
+  * The Photographers Coach: Helping you achieve success in your photography Improve your Photography
+  * How to Grow as a Photographer by Tony Luna
 ***
 # Unsorted
 ### Unsure

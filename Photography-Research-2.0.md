@@ -146,8 +146,24 @@ Digital Wedding Photographers
     * Fifty Paths to Creative Photography by Michael Freeman
     * The Art of Photography by Art Wolfe
     * The Art of Photography: An Approach to Personal Expression by Bruce Barnbaum
-    * Creative Illustration by Andrew Loomis. It's a book about composition, light, and color. The techniques apply to all visual art forms.
- 
+    * Master the Art of Photographic Composition: How to Create truly Artistic Photographs in 30 Simple Steps
+    * Capture the Magic: Train Your Eye, Improve Your Photographic Composition by Jack Dykinga
+    * Creative Composition: Digital Photography Tips & Technique
+    * Photography the Art of Composition by Bert Krages
+   
+### Visual Design
+* General
+  * **Books**
+    * Creative Illustration by Andrew Loomis. It's a book about composition, light, and color. The techniques apply to all visual art forms. 
+    * Elements of Dynamic Symmetry by Hambidge
+    * Pictorial Composition : and the critical judgment of pictures : a handbook for students and lovers of art
+    * Composition of Fine Art by Edith Kettelle
+    * The Art of Composition - Jacobs
+
+### Techniques
+* Black and White
+  * **Books**
+    * Creative Black and White Digital Photography Tips and Techniques by Harold Davis
 
 ***
 # Advanced Photography
@@ -185,6 +201,17 @@ Digital Wedding Photographers
   * Digital Cinematography: Fundamental, Tools, Techniques, and Workflows
   * Digital Cinematography by David Stump
 
+***
+# Post Processing
+### General
+* **Books**
+  * From Camera to Computer: How to Make Fine Photographs through examples, tips, and techniques
+  * Skin: The Complete Guide to Digitally Lighting, Photographing, and Retouching
+### Photoshop
+* **Books**
+  * Photography - The Photoshop Handbook: Simple Ways to Create Visually Stunning Photos
+  * The Photoshop Workbook: Professional Retouching and Compositing Tips, Tricks, and Techniques
+  * Photoshop Creative
 ***
 # Unsorted
 ### Unsure

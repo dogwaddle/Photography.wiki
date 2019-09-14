@@ -1,4 +1,17 @@
 # Basic
+### Beginner Specific
+   * **Books**
+     * Digital Photography: An Introduction, 5th Edition by Tom Ang
+     * Fundementals of Photography by Tom Ang
+### General
+   * **Books**
+     * How to Photography Absolutely Everything by Tom Ang
+     * Camera & Craft: Learning the Technical Art of Digital Photography by Andy Batt
+     * Digital Photography 1-5 by Scott Kelby
+   * **Video**
+     * Lectures on Digital Photography YouTube Playlist I have
+### Exposure Triangle
+     * PhotoPills: The Ultimate Guide to Depth of Field
 
 # Intermediate
 ## How do I break this down?
@@ -12,8 +25,8 @@
       * The Art, Science, and Craft of Great Landscape Photography by Glenn Randall
       * National Audubon Society Guide to Landscape Photography(2nd edition) by Tim Fitzharris
       * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski 
-    * **Learning Websites** - put stuff here
-    * **Inspirations** - put stuff here
+    * **Learning Websites** - Dave Morrow Blog / 
+    * **Inspirations** - Ansel Adams / Thomas Heaton / 
   * Wildlife Photography
     * Bird Photography
       * **Books**
@@ -185,8 +198,9 @@ Digital Wedding Photographers
 * Candid Photography
 * Fine Art Photography
 ***
-### To Place
+### Uncategorized Yet
 * Black and White Photography by Henry Horenstein
 * Creative Black and White Digital Photography Tips and Techniques by Harold Davis
 * Travel and Street Photography From Snapshots to Great Shots by John Batdorff
 * Picture Perfect Practice: A Self-Training Guide to Mastering the Challenges of taking World-Class Photographs
+* The Complete Photography by Tom Ang

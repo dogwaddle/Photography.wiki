@@ -103,6 +103,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Chris Wiewiora](http://www.crispyscapes.com/) - landscape and travel
 * [Bobby Johsi](www.bobbyjoshi.com) - very active on Instagram
 * [Daniel Tran](https://danieltranphotography.com/gallery/) 
+* [Elizabeth Gadd](https://www.elizabethgadd.com/)
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color

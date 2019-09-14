@@ -69,6 +69,8 @@ Pet Photography / Boudoir Photography
  * [Mikko Lagerstedt](https://www.mikkolagerstedt.com/galleries) - he verges on going into the type of photography I don't like, but on quick glance there is something I like about his work. 
  * [Dave Morrow](https://photos.davemorrowphotography.com/) - portfolio isn't particularly strong, but I like him a lot as a person. He has a nice blog and Youtube channel. 
 
+**Astrophotography**
+* [Ben Canales](https://www.thestartrail.com/Starry-Nights/Landscapes)
 
 ### Wildlife Photography
 **Generally Speaking**

@@ -22,7 +22,6 @@
 * PhotoPills: The Ultimate Guide to Depth of Field
 
 # Intermediate
-## How do I break this down?
 ## By Genres
 ### Places
 * Nature Photography
@@ -57,7 +56,6 @@
     * **Books**
       * PhotoPills: How to Shoot Truly Contagious Milky Way Pictures
     * **Learning Websites** - put stuff here
-***
 ### People
   * Portrait Photography
     * General Portrait Photography
@@ -79,8 +77,7 @@
           * 50 Lighting Setups for Portrait Photographers: Easy to Follow Lighting Designs and Diagrams
           * Portrait Lighting for Digital Photographers: the Basics and Beyond
           * Simple Lighting Techniques for Portrait Photographers
-          * Master Lighting Guide for Portrait Photographers
-         
+          * Master Lighting Guide for Portrait Photographers   
     * Newborn Photography
     * Adolescent Photography
     * Adult Photography
@@ -110,9 +107,7 @@ Digital Wedding Photographers
                * Master Lighting Guide for Wedding Photographers
       * Conventions / Parties / other?
   * Sports Photography
-
-***
-## General Components
+## Intermediate Photography: Lighting, Art, Design, and Techniques
 ### Lighting
 * General
   * **Books**
@@ -150,7 +145,6 @@ Digital Wedding Photographers
     * Capture the Magic: Train Your Eye, Improve Your Photographic Composition by Jack Dykinga
     * Creative Composition: Digital Photography Tips & Technique
     * Photography the Art of Composition by Bert Krages
-   
 ### Visual Design
 * General
   * **Books**
@@ -159,12 +153,10 @@ Digital Wedding Photographers
     * Pictorial Composition : and the critical judgment of pictures : a handbook for students and lovers of art
     * Composition of Fine Art by Edith Kettelle
     * The Art of Composition - Jacobs
-
 ### Techniques
 * Black and White
   * **Books**
     * Creative Black and White Digital Photography Tips and Techniques by Harold Davis
-
 ***
 # Advanced Photography
 ### Business of Photography

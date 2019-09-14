@@ -65,6 +65,7 @@ Pet Photography / Boudoir Photography
  * [David Ward](http://www.into-the-light.com)
  * [Mikko Lagerstedt](https://www.mikkolagerstedt.com/galleries) - he verges on going into the type of photography I don't like, but on quick glance there is something I like about his work. 
 
+
 ### Wildlife Photography
 **Generally Speaking**
 * [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
@@ -122,6 +123,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
 * [Colin Prior](https://colinprior.co.uk/colin-prior-biography/)
 * [Paul Zizka](https://zizka.ca/)
+* [Benjamin Hardman](https://benjaminhardman.com/nkf1ucwq0i8hm621kpe7khfj8t9s5j)
 
 ### Type C
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel
@@ -192,6 +194,7 @@ My thoughts on this category? - put thoughts here
  * [Hillary Younger](https://www.hillaryyoungerphotography.com/collections/all) /
  * [Artur Stanisz](http://www.arturstanisz.com/)
  * [Christian Hoiberg](http://www.choiberg.com/)
+ * [midnight photography](https://www.midnightphotography.com.au/portfolio)
 
 ### Photography people recommend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)

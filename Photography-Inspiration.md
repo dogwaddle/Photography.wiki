@@ -17,7 +17,6 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
  * [Edward Burtynsky](https://www.edwardburtynsky.com/) 
 
 **Long time Photographers**
- * [Galen Rowell](http://www.mountainlight.com/)
  * [Clyde Butcher(Large Format)](www.clydebutcher.com)
  * [Franco Fontana (Minimalist)](http://francofontanaphotographer.com/)
 
@@ -34,9 +33,14 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 * [Daniel Kordan](http://danielkordan.com/gallery/)
 * [Joe Cornish](http://www.joecornishphotographer.com/gallery-category/homeland/)
 
+### Standard Landscape Photography
+* [Glenn Randall](https://www.glennrandall.com/)
+* [Galen Rowell](http://www.mountainlight.com/)
+
 **Uncategorized**
  * [Thomas Heaton](https://thomasheaton.co.uk/)
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
+ * [Alex Burke](https://www.alexburkephoto.com/panoramas) 
 
 ### Wildlife Photography
 * **Generally Speaking**

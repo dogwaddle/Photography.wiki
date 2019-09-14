@@ -26,6 +26,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/) / [instagram](https://www.instagram.com/benhornephoto/)
  * [Colin Bell](https://www.colinbell.photography/river-brathay-wip)
+* [Simon Baxter](https://baxter.photos/) - Captures woodlands and landscapes, also makes youtube videos
 
 **Melodramatic Landscapes**
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)

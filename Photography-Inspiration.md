@@ -101,6 +101,9 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Amos Chapple](http://www.amoschapplephoto.com/)
 
 ### Type B
+* [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
+
+### Type C
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel
 * [Chris Wiewiora](http://www.crispyscapes.com/) - landscape and travel
 * [Bobby Johsi](www.bobbyjoshi.com) - very active on Instagram
@@ -145,8 +148,6 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [clondon](http://clondon.me)
 * [polaris-14](adhika.photoshelter.com)
 * [pickle_mic](www.miguelamontana.com)
-
-
 
 ### Photography people reccomend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)

@@ -10,7 +10,14 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 ### Landscape Photography
 * Ansel Adams
 * Thomas Heaton
-* 
+* Glenn Ketchum
+* Galen Rowell
+* Ben Horne(great website)
+* Marc Adamus
+* Rodney Lough Jr
+* Alexandre Deschaumes
+* Clyde Butcher(Large Format)
+* Franco Fontana (Minimalist)
 ### Wildlife Photography
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography

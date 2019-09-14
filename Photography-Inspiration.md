@@ -8,6 +8,9 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 # Places
 ## Nature Photography
 ### Landscape Photography
+* Ansel Adams
+* Thomas Heaton
+* 
 ### Wildlife Photography
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography

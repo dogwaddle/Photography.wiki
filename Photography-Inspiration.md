@@ -31,7 +31,7 @@ Pet Photography / Boudoir Photography
 ### Landscape Photography
 
 **My Favorites**
- * [Ansel Adams](http://anseladams.com/)
+ * **[Ansel Adams](http://anseladams.com/)** /  Ansel Adams 400 photographs /Ansel Adams in the National Parks
  * [Edward Burtynsky](https://www.edwardburtynsky.com/) 
 
 **Long time Photographers**

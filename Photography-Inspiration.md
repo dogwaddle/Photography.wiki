@@ -6,13 +6,21 @@
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 * [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
 * [Bryan Schutmaat](http://www.bryanschutmaat.com/portraits) - need to look more into him, he may be more documentary 
+### Exploration
+Pet Photography / Boudoir Photography / Professional Photography(Headshots)
 
-### Pet Photography
+## Event Photography
+### Concert Photographer
+* [Ryan Johnston](https://ryanjohnstonco.squarespace.com/)
+
 ### Explorations
-Boudoir Photography / Professional Photography(Headshots) / Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography
+ Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography
 ***
 # Places
 ## Nature Photography
+### Landscape & Wildlife
+* [Jack Dykinga](https://www.dykinga.com/browse)
+
 ### Landscape Photography
 
 **My Favorites**
@@ -36,6 +44,8 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 * [Ted Gore](http://www.tedgorecreative.com/recentwork)
 * [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
 * [Ryan Dyar](https://www.ryandyar.com/)
+* [Stefan Hefele](http://www.stefan-hefele.de/en/)
+* [Miles Morgan](https://500px.com/milesmorganphotography)
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
@@ -101,8 +111,11 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
 * [Amos Chapple](http://www.amoschapplephoto.com/)
 
+
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
+* [Colin Prior](https://colinprior.co.uk/colin-prior-biography/)
+
 
 ### Type C
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel
@@ -110,6 +123,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Bobby Johsi](www.bobbyjoshi.com) - very active on Instagram
 * [Daniel Tran](https://danieltranphotography.com/gallery/) 
 * [Elizabeth Gadd](https://www.elizabethgadd.com/)
+* [Trey Ratcliff](https://stuckincustoms.smugmug.com/Portfolio/)
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color

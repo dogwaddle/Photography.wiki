@@ -31,6 +31,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
  * [Marc Adamus](https://www.marcadamus.com/)
  * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories
 * [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes
+* [Ted Gore](http://www.tedgorecreative.com/recentwork) 
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)

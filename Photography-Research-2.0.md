@@ -20,9 +20,9 @@
      * Lectures on Digital Photography YouTube Playlist I have
 ### Exposure Triangle
 * PhotoPills: The Ultimate Guide to Depth of Field
-
-# Intermediate
-## By Genres
+***
+# Intermediate Photography
+## Organized by Genres
 ### Places
 * Nature Photography
   * Landscape Photography

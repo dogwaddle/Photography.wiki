@@ -3,6 +3,7 @@
 ### Classical Portraits
 * Joey L
 * [Simona Smrckova](https://www.simsfoto.com/)
+* [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 ### Pet Photography
 ### Explorations
 Boudoir Photography / Professional Photography(Headshots) / Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography
@@ -43,6 +44,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 ### Urban Landscapes
 * [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
+* [Olivo Barbieri](http://www.olivobarbieri.it/) / Ersatz Lights
 
 ### Architectural Photography
 
@@ -52,8 +54,11 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 
 ***
 ### Things
+### Fashion Photography
+* [Miles Aldridge](http://www.artnet.com/artists/miles-aldridge/) / I Only Want You to Love Me
+
 ### Explorations
-Abstract Photography / Product Photography / Food Photography / Macro Photography / Fashion Photography / Still Life Photography 
+Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
 ***
 ### Techniques
 ### Explorations
@@ -66,6 +71,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Travel Photography
 * [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
+* [David duChemin](https://davidduchemin.com/) / The Soul of the Camera: The Photographer's Place in Picture-Making
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
@@ -74,6 +80,9 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
 * [Joel Sternfeld](https://www.joelsternfeld.net/) / American Prospects
+* [Todd Hido](http://www.toddhido.com/) / House Hunting
+* [Victoria Sambunaris](https://www.victoriasambunaris.com/f3fp0hn2uo40muigm435lklfjqoi0n) / [instagram](https://www.instagram.com/victoriasambunaris/) / Taxonomy of a Landscape
+* [Alec Sloth](https://alecsoth.com/photography/) / Sleeping by the Mississippi 
 
 ### Exploration
  Editorial Photography
@@ -81,6 +90,11 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Fine Art Photography
 * [Wim Wenders](http://www.wim-wenders.com/photo/written-in-the-west/) / Written in the West 
 * [Karin Apollonia Muller](http://karinapolloniamueller.com/) / Angels in Fall
-
+* [Peter Bialobrezeski](https://www.bialobrzeski.net/) / Lost in Translation
+* [Larry Sultan](http://larrysultan.com/) / The Valley
 
 ### Uncategorized
+* [Andreas Tschersich](http://www.tschersich.ch/) / Peripher
+
+### Youtubers
+* [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)

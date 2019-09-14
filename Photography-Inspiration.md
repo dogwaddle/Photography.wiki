@@ -35,6 +35,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 * [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes
 * [Ted Gore](http://www.tedgorecreative.com/recentwork)
 * [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
+* [Ryan Dyar](https://www.ryandyar.com/)
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)

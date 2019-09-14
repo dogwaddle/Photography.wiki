@@ -37,7 +37,7 @@ Pet Photography / Boudoir Photography / Professional Photography(Headshots)
 * [Simon Baxter](https://baxter.photos/) - Captures woodlands and landscapes, also makes youtube videos
 
 **Melodramatic Landscapes**
- * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/) / [Marc Adamus](https://www.marcadamus.com/) / [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories / [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes / [Ted Gore](http://www.tedgorecreative.com/recentwork)  [Jarod Castaing](https://www.jarrodcastaing.com/gallery) / [Ryan Dyar](https://www.ryandyar.com/) / [Stefan Hefele](http://www.stefan-hefele.de/en/) / [Miles Morgan](https://500px.com/milesmorganphotography) / [Luke Tscharke](https://luketscharke.com/product-category/gallery/) / [Chip Phillips](https://www.chipphillipsphotography.com/) / [Hillary Younger](https://www.hillaryyoungerphotography.com/collections/all) /
+ There might be a Landscape photographer you love. Perhaps I have never heard of them. But they could also be what I coin a melodramatic landscape photographer. See my notes at bottom of page about this sub genre. 
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
@@ -160,7 +160,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Travel/Lifestyle Photography
 * [Hans Becker](http://www.hannesbecker.com)
 
-**Melodramatic Landscapes**
+### Melodramatic Landscape Photography
 My thoughts on this category? - put thoughts here
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
  * [Marc Adamus](https://www.marcadamus.com/)

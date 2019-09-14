@@ -61,6 +61,7 @@ Pet Photography / Boudoir Photography
  * [Thomas Heaton](https://thomasheaton.co.uk/)
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
  * [Alex Burke](https://www.alexburkephoto.com/panoramas) 
+ * [David Ward](http://www.into-the-light.com)
 
 ### Wildlife Photography
 **Generally Speaking**
@@ -90,6 +91,8 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
 ***
 ### Techniques
+### Weird Techniques?
+* [Ian Ruhter](https://www.ianruhter.com/work) - Wet Plate - work is cool but website is annoying
 ### Minimalist Photography
 * [Brian Kosoff](http://www.kosoff.com/GalleryMain.asp?GalleryID=127089&AKey=C782FMS2) - mainly landscapes I believe
 
@@ -100,9 +103,10 @@ Abstract Photography / Product Photography / Food Photography / Macro Photograph
 Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large Format Photography / Black and White Photography / Composite Photography / Drone Photography / 
 ***
 ## Storytelling
-### Photo Journalism
+### Photo Journalism / Photo Storytelling
 * [Jan Garup](https://jangrarup.photoshelter.com/)
-* [Pete Souza](https://www.petesouza.com/)
+* [Pete Souza](https://www.petesouza.com/) 
+* [George Steinmetz](https://georgesteinmetz.com/)
 
 ## Travel Photography
 ### Type A
@@ -145,6 +149,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Karin Apollonia Muller](http://karinapolloniamueller.com/) / Angels in Fall
 * [Peter Bialobrezeski](https://www.bialobrzeski.net/) / Lost in Translation
 * [Larry Sultan](http://larrysultan.com/) / The Valley
+* [Hiroshi Sugimoto](https://www.sugimotohiroshi.com/)
 
 ### Uncategorized
 * [Andreas Tschersich](http://www.tschersich.ch/) / Peripher
@@ -183,6 +188,8 @@ My thoughts on this category? - put thoughts here
  * [Luke Tscharke](https://luketscharke.com/product-category/gallery/) 
  * [Chip Phillips](https://www.chipphillipsphotography.com/) 
  * [Hillary Younger](https://www.hillaryyoungerphotography.com/collections/all) /
+ * [Artur Stanisz](http://www.arturstanisz.com/)
+ * [Christian Hoiberg](http://www.choiberg.com/)
 
 ### Photography people recommend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)

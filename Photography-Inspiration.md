@@ -1,7 +1,7 @@
 # People
 ## Portrait Photography
 ### Classical Portraits
-* Joey L
+* [Joey L](https://www.joeyl.com/overview/category/quick-portfolio) - probably my favorite portrait photographer
 * [Simona Smrckova](https://www.simsfoto.com/)
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 * [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
@@ -24,11 +24,13 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/) / [instagram](https://www.instagram.com/benhornephoto/)
+ * [Colin Bell](https://www.colinbell.photography/river-brathay-wip)
 
 **Melodramatic Landscapes**
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
  * [Marc Adamus](https://www.marcadamus.com/)
  * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories
+* [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
@@ -49,6 +51,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 * **Generally Speaking**
 * [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
 * [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/) / Photographs from the Edge
+* [Colby Brown](https://www.colbybrownphotography.com)
 
 * **Bird Photography**
 

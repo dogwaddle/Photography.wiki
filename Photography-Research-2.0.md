@@ -77,8 +77,7 @@
           * Portrait Lighting for Digital Photographers: the Basics and Beyond
           * Simple Lighting Techniques for Portrait Photographers
           * Master Lighting Guide for Portrait Photographers
-          
-
+         
     * Newborn Photography
     * Adolescent Photography
     * Adult Photography
@@ -144,6 +143,19 @@ Digital Wedding Photographers
   * **Books**
     * The Photographer's Eye by Michael Freeman
     * The Photographer's Mind by Michael Freeman
+
+***
+# Advanced Photography
+### Business of Photography
+* VisionMongers: Making a Life and a Living in Photography
+* Best Business Practices for Photographers by John Harrington (3rd edition) 
+* Photographers Market 2018: How and where to sell your photography 
+* The Photographer’s Pricing System by Alicia Caine
+* Sell & Re-sell your Photos by Rohn Engh & Mikael Karlsson
+* More Best Business Practices for Photographers by John Harrington
+* The Photographer’s Guide to Marketing and Self Promotion by Maria Piscopo
+* How to Photography and Market Houses to Sell Fast
+* Licensing Photography
 
 ***
 ### Unsure

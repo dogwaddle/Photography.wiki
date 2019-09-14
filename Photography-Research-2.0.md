@@ -1,13 +1,21 @@
 # Basic
+### Understanding Photography
+* **Books**
+  * Camera: A History of Photography from Daguerreotype to Digital – Todd Gustavson
+
 ### Beginner Specific
    * **Books**
      * Digital Photography: An Introduction, 5th Edition by Tom Ang
      * Fundementals of Photography by Tom Ang
+     * How to Photograph Absolutely Everything: Successful Pictures From Your Digital Camera by Tom Ang
+     * 
 ### General
    * **Books**
      * How to Photography Absolutely Everything by Tom Ang
      * Camera & Craft: Learning the Technical Art of Digital Photography by Andy Batt
      * Digital Photography 1-5 by Scott Kelby
+     * LIFE Guide to Digital Photography by Joe McNally
+     * Complete Digital Photography by Ian Farrell
    * **Video**
      * Lectures on Digital Photography YouTube Playlist I have
 ### Exposure Triangle
@@ -131,10 +139,18 @@ Digital Wedding Photographers
   * **Books**
     * Minimalist Lighting: Professional Techniques for Location Photography
     * Available Light: Photographic Techniques for Using Existing Light Sources
+### The Art of Photography
+* General
+  * **Books**
+    * The Photographer's Eye by Michael Freeman
+    * The Photographer's Mind by Michael Freeman
+
 ***
 ### Unsure
 * Galen Rowell’s Vision: The Art of Adventure Photography
 * The Complete Photographer by Tom Ang
+* The Moment it Clicks: Photography Secrets From One of the World’s Top Shooters – Joe McNally
+* Creative Black and White – Harold Davis
 ***
 ### People
   * Portrait Photography

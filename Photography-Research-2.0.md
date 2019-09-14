@@ -115,9 +115,6 @@ Digital Wedding Photographers
     * The Speedlight Studio: Professional Portraits with Portable Flash
     * Speedliter's Handbook by Syl Arena
     * Hot Shoe Diaries and the moment it clicks by Joe McNally
-* Natural Light
-  * **Books**
-    * Available Light: Photographic Techniques for Using Existing Light Sources
 * Studio Lighting
   * **Books**
     * Softbox Lighting Techniques for Professional Photographers

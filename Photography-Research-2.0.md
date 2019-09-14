@@ -140,6 +140,11 @@ Digital Wedding Photographers
   * **Books**
     * The Photographer's Eye by Michael Freeman
     * The Photographer's Mind by Michael Freeman
+    * Fifty Paths to Creative Photography by Michael Freeman
+    * The Art of Photography by Art Wolfe
+    * The Art of Photography: An Approach to Personal Expression by Bruce Barnbaum
+    * Creative Illustration by Andrew Loomis. It's a book about composition, light, and color. The techniques apply to all visual art forms.
+ 
 
 ***
 # Advanced Photography
@@ -154,15 +159,29 @@ Digital Wedding Photographers
   * The Photographer’s Guide to Marketing and Self Promotion by Maria Piscopo
   * How to Photography and Market Houses to Sell Fast
   * Licensing Photography
+
 ### Storytelling in Photography
 * **Books**
   * Storytelling with Photographs: How to create a Photo Essay - Anne Darling
+
 ### Improving Photography
 * **Books**
   * The Visual Toolbox: 60 Lessons for Stronger Photographs(Voices that Matter)
   * Advancing Your Photography: A Handbook for Creating Photos You’ll Love
   * The Photographers Coach: Helping you achieve success in your photography Improve your Photography
   * How to Grow as a Photographer by Tony Luna
+  * Michael Freeman’s 101 Top Digital Photography Tips - not sure if this is any good, but I might find some good tips, you never know
+
+### Framing & Printing
+* **Books**
+  * Fine Art Inkjet Printing: The Craft and Art of the Fine Digital Print by Jim Nickelson
+  * The Print and the Process by Ansel Adams
+
+### Videography
+* **Books**
+  * Digital Cinematography: Fundamental, Tools, Techniques, and Workflows
+  * Digital Cinematography by David Stump
+
 ***
 # Unsorted
 ### Unsure

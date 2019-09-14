@@ -28,6 +28,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 **Melodramatic Landscapes**
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
  * [Marc Adamus](https://www.marcadamus.com/)
+ * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)

@@ -39,6 +39,61 @@
     * **Learning Websites** - put stuff here
     * **Inspirations** - put stuff here
 ***
+### People
+  * Portrait Photography
+    * General Portrait Photography
+      * Overview
+        * **Books**
+          * Essential Elements of Portrait Photography by Bill Israelson
+          * Portrait Photography by Mark Cleghorn
+          * Lighting, Posing and Retouching for Digital Portrait Photographers
+      * Posing
+        * **Books**
+          * Professional Posing Techniques for Wedding and Portrait Photographers
+          * Posing Techniques for Location Portrait Photography
+          * 500 Poses for Photographing Women: A Visual Sourcebook for Portrait Photographers
+          * Picture Perfect Posing - Practicing the Art of Posing for Photographers and Models by Roberto Valenzuela
+      * Lighting
+        * **Books**
+          * The Dramatic Portrait: The Art of Crafting light and shadow
+          * Creative Collection: Black and White, Close-Ups, and Night
+          * 50 Lighting Setups for Portrait Photographers: Easy to Follow Lighting Designs and Diagrams
+          * Portrait Lighting for Digital Photographers: the Basics and Beyond
+          * Simple Lighting Techniques for Portrait Photographers
+          * Master Lighting Guide for Portrait Photographers
+          
+
+    * Newborn Photography
+    * Adolescent Photography
+    * Adult Photography
+      * Classical Portraits(Joey L)
+      * Boudoir Photography
+      * Professional Photography(Headshots) 
+    * Pet Photography
+      * **Books**
+        * Pet Photography: From Snapshots to Great Shots
+    * Model Photography
+      * Lighting
+        * **Books**
+          * Lighting Techniques for Photographing Model Portfolios: Strategies for Digital Photographers
+
+  * Group Photography
+    * Family Photography
+    * Event Photography
+      * Engagement Photography 
+      * Wedding Photography
+        * Posing
+          * **Books**
+            * Master Posing Guide for Wedding Photographers
+            * 500 Poses for Photographing Brides: A Visual Sourcebook for Professional 
+Digital Wedding Photographers
+           * Light
+             * **Books**
+               * Existing Light Techniques for Wedding and Portrait Photography
+               * Master Lighting Guide for Wedding Photographers
+      * Conventions / Parties / other?
+  * Sports Photography
+***
     * **Books** - put stuff here
     * **Learning Websites** - put stuff here
     * **Inspirations** - put stuff here
@@ -102,4 +157,9 @@
 ### Other/Unsure
 * Candid Photography
 * Fine Art Photography
-# Advanced
+***
+### To Place
+* Black and White Photography by Henry Horenstein
+* Creative Black and White Digital Photography Tips and Techniques by Harold Davis
+* Travel and Street Photography From Snapshots to Great Shots by John Batdorff
+* Picture Perfect Practice: A Self-Training Guide to Mastering the Challenges of taking World-Class Photographs

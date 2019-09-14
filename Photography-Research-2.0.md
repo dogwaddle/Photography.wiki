@@ -32,7 +32,10 @@
       * Nature and Landscape Photography by Martin Borg
       * The Art, Science, and Craft of Great Landscape Photography by Glenn Randall
       * National Audubon Society Guide to Landscape Photography(2nd edition) by Tim Fitzharris
-      * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski 
+      * Landscape Photography by Tim Fitzharris
+      * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski
+      * Mountain Light: In search of the dynamic landscape by Galen Rowell 
+    
     * **Learning Websites** - Dave Morrow Blog / 
   * Wildlife Photography
     * Bird Photography

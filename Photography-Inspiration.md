@@ -57,6 +57,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 * [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
 * [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/) / Photographs from the Edge
 * [Colby Brown](https://www.colbybrownphotography.com)
+* [John Shaw](http://www.johnshawphoto.com/)
 
 **Bird Photography**
 
@@ -133,6 +134,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Uncategorized
 * [Andreas Tschersich](http://www.tschersich.ch/) / Peripher
+* [Dave Brosha](https://davebrosha.com/)
 
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)

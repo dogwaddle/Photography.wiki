@@ -6,8 +6,12 @@
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 * [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
 * [Bryan Schutmaat](http://www.bryanschutmaat.com/portraits) - need to look more into him, he may be more documentary 
+
+### Professional Portraitures(Headshots)
+* [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)
+
 ### Exploration
-Pet Photography / Boudoir Photography / Professional Photography(Headshots)
+Pet Photography / Boudoir Photography 
 
 ## Event Photography
 ### Concert Photographer
@@ -38,7 +42,10 @@ Pet Photography / Boudoir Photography / Professional Photography(Headshots)
 * [Simon Baxter](https://baxter.photos/) - Captures woodlands and landscapes, also makes youtube videos
 
 **Melodramatic Landscapes**
- There might be a Landscape photographer you love. Perhaps I have never heard of them. But they could also be what I coin a melodramatic landscape photographer. See my notes at bottom of page about this sub genre. 
+ There might be a Landscape photographer you love. Perhaps I have never heard of them. But they could also be what I coin a melodramatic landscape photographer. See my notes at bottom of page about this sub genre. One or two I do like though:
+* [Erin Babnik](https://erinbabnik.com/portfolio/moving/) - annoying website though
+* [Killan Schoenberger](http://www.kilianschoenberger.de/)
+
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
@@ -160,6 +167,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Travel/Lifestyle Photography
 * [Hans Becker](http://www.hannesbecker.com)
+* [Andrew Kearns](https://andrewtkearns.com/)
 
 ### Melodramatic Landscape Photography
 My thoughts on this category? - put thoughts here
@@ -176,8 +184,10 @@ My thoughts on this category? - put thoughts here
  * [Chip Phillips](https://www.chipphillipsphotography.com/) 
  * [Hillary Younger](https://www.hillaryyoungerphotography.com/collections/all) /
 
-### Photography people reccomend but I am unable to get into
+### Photography people recommend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)
 * [Russ Barnes](www.russbarnes.co.uk)
 * [Tom Till](www.tomtill.com) - website sucked, was buggy 
+* Kevin Russ
+* [Prajit Ravindran](https://www.lightcameramagic.com/landscapes)
 

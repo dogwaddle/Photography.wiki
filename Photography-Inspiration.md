@@ -157,6 +157,24 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [polaris-14](adhika.photoshelter.com)
 * [pickle_mic](www.miguelamontana.com)
 
+### Travel/Lifestyle Photography
+* [Hans Becker](http://www.hannesbecker.com)
+
+**Melodramatic Landscapes**
+My thoughts on this category? - put thoughts here
+ * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
+ * [Marc Adamus](https://www.marcadamus.com/)
+ * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories 
+ * [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes 
+ * [Ted Gore](http://www.tedgorecreative.com/recentwork)  
+ * [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
+ * [Ryan Dyar](https://www.ryandyar.com/) 
+ * [Stefan Hefele](http://www.stefan-hefele.de/en/) 
+ * [Miles Morgan](https://500px.com/milesmorganphotography) 
+ * [Luke Tscharke](https://luketscharke.com/product-category/gallery/) 
+ * [Chip Phillips](https://www.chipphillipsphotography.com/) 
+ * [Hillary Younger](https://www.hillaryyoungerphotography.com/collections/all) /
+
 ### Photography people reccomend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)
 * [Russ Barnes](www.russbarnes.co.uk)

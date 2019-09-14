@@ -135,7 +135,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)
 
 ### Folks From Reddits
-*[ph0tora](www.rportelli.com)
+* [ph0tora](www.rportelli.com)
 * [iamthetophergopher](www.chrhunterphoto.com)
 * [subcriminal](www.kriswood.uk)
 * [Kalanrobb](www.kalanrobb.com)

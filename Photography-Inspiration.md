@@ -37,7 +37,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 ### Wildlife Photography
 *** Generally Speaking**
 * [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
-* [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/)
+* [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/) / Photographs from the Edge
 
 *** Bird Photography**
 
@@ -60,7 +60,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Pete Souza](https://www.petesouza.com/)
 
 ### Travel Photography
-* [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/)
+* [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
 
 ### Exploration
 Travel Photography / Street Photography / Photojournalism / Documentary Photography / Editorial Photography

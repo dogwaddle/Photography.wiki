@@ -18,7 +18,7 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
  * [Franco Fontana (Minimalist)](http://francofontanaphotographer.com/)
 
 **Beauty in the Detail**
- * [Ben Horne(great website)](https://www.benhorne.com/)
+ * [Ben Horne(great website)](https://www.benhorne.com/) / [instagram](https://www.instagram.com/benhornephoto/)
 
 **Melodramatic Landscapes**
  * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)

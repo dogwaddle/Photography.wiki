@@ -28,12 +28,19 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)
+ * [Chris Burkard](https://www.chrisburkard.com/Stills/Landscape/) / [instagram](https://www.instagram.com/chrisburkard/)
 
 **Uncategorized**
  * [Thomas Heaton](https://thomasheaton.co.uk/)
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
 
 ### Wildlife Photography
+*** Generally Speaking**
+* [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
+* [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/)
+
+*** Bird Photography**
+
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography
 
@@ -51,6 +58,9 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Photo Journalism
 * [Jan Garup](https://jangrarup.photoshelter.com/)
 * [Pete Souza](https://www.petesouza.com/)
+
+### Travel Photography
+* [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/)
 
 ### Exploration
 Travel Photography / Street Photography / Photojournalism / Documentary Photography / Editorial Photography

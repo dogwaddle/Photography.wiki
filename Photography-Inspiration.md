@@ -37,15 +37,7 @@ Pet Photography / Boudoir Photography / Professional Photography(Headshots)
 * [Simon Baxter](https://baxter.photos/) - Captures woodlands and landscapes, also makes youtube videos
 
 **Melodramatic Landscapes**
- * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/)
- * [Marc Adamus](https://www.marcadamus.com/)
- * [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories
-* [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes
-* [Ted Gore](http://www.tedgorecreative.com/recentwork)
-* [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
-* [Ryan Dyar](https://www.ryandyar.com/)
-* [Stefan Hefele](http://www.stefan-hefele.de/en/)
-* [Miles Morgan](https://500px.com/milesmorganphotography)
+ * [Alexandre Deschaumes](https://www.alexandredeschaumes.com/) / [Marc Adamus](https://www.marcadamus.com/) / [Michael Shain Blum](http://www.shainblumphoto.com/) / also does great city scapes and time lapses, would be good to add him to those categories / [Martin Birks](http://www.martinbirksphotography.co.uk/) - focuses on dramatic English landscapes / [Ted Gore](http://www.tedgorecreative.com/recentwork)  [Jarod Castaing](https://www.jarrodcastaing.com/gallery) / [Ryan Dyar](https://www.ryandyar.com/) / [Stefan Hefele](http://www.stefan-hefele.de/en/) / [Miles Morgan](https://500px.com/milesmorganphotography) / [Luke Tscharke](https://luketscharke.com/product-category/gallery/) / [Chip Phillips](https://www.chipphillipsphotography.com/)
 
 **Beautiful Landscapes**
  * [Rodney Lough Jr](https://www.rodneyloughjr.com/)

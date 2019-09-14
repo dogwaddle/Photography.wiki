@@ -75,6 +75,9 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
 ***
 ### Techniques
+### Minimalist Photography
+* [Brian Kosoff](http://www.kosoff.com/GalleryMain.asp?GalleryID=127089&AKey=C782FMS2) - mainly landscapes I believe
+
 ### Explorations
 Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large Format Photography / Black and White Photography / Composite Photography / Drone Photography / Minimalist Photography
 ***

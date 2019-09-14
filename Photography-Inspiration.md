@@ -25,6 +25,8 @@ Pet Photography / Boudoir Photography
 ### Landscape & Wildlife
 * [Jack Dykinga](https://www.dykinga.com/browse)
 * [Paul Wakefield](https://www.paulwakefield.co.uk/home&l=true?expandable=200) - his website was annoying, so this might be wrong category for him
+* [Mark Little John](http://marklittlejohnphotography.com/)
+
 
 ### Landscape Photography
 
@@ -46,6 +48,7 @@ Pet Photography / Boudoir Photography
 * [Erin Babnik](https://erinbabnik.com/portfolio/moving/) - annoying website though
 * [Killan Schoenberger](http://www.kilianschoenberger.de/)
 * [Alex Noriega](https://www.alexnoriega.com/favorites)
+* [Martin Rak](https://www.martinrak.cz/)
 
 
 **Beautiful Landscapes**
@@ -64,6 +67,7 @@ Pet Photography / Boudoir Photography
  * [Alex Burke](https://www.alexburkephoto.com/panoramas) 
  * [David Ward](http://www.into-the-light.com)
  * [Mikko Lagerstedt](https://www.mikkolagerstedt.com/galleries) - he verges on going into the type of photography I don't like, but on quick glance there is something I like about his work. 
+ * [Dave Morrow](https://photos.davemorrowphotography.com/) - portfolio isn't particularly strong, but I like him a lot as a person. He has a nice blog and Youtube channel. 
 
 
 ### Wildlife Photography
@@ -118,7 +122,6 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
 * [Amos Chapple](http://www.amoschapplephoto.com/)
 
-
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
 * [Colin Prior](https://colinprior.co.uk/colin-prior-biography/)
@@ -132,6 +135,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Daniel Tran](https://danieltranphotography.com/gallery/) 
 * [Elizabeth Gadd](https://www.elizabethgadd.com/)
 * [Trey Ratcliff](https://stuckincustoms.smugmug.com/Portfolio/)
+* [Elia Locardi](https://portfolio.elialocardi.com/)
 
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
@@ -195,6 +199,7 @@ My thoughts on this category? - put thoughts here
  * [Artur Stanisz](http://www.arturstanisz.com/)
  * [Christian Hoiberg](http://www.choiberg.com/)
  * [midnight photography](https://www.midnightphotography.com.au/portfolio)
+ * [Sean Bagshaw](http://www.outdoorexposurephoto.com/)
 
 ### Photography people recommend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)

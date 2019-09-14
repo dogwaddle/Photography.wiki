@@ -35,11 +35,11 @@ Boudoir Photography / Professional Photography(Headshots) / Family Photography /
  * [Glenn Ketchum](https://www.robertglennketchum.com/)
 
 ### Wildlife Photography
-*** Generally Speaking**
+* **Generally Speaking**
 * [Paul Nicklen](https://paulnicklen.com) / [instagram](https://www.instagram.com/paulnicklen/)
 * [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/) / Photographs from the Edge
 
-*** Bird Photography**
+* **Bird Photography**
 
 ### Urban Landscapes
 * [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
@@ -69,5 +69,6 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
+
 ### Exploration
  Editorial Photography

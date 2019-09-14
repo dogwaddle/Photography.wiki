@@ -178,4 +178,5 @@ My thoughts on this category? - put thoughts here
 ### Photography people reccomend but I am unable to get into
 * [Ken Duncan](https://kenduncan.com/)
 * [Russ Barnes](www.russbarnes.co.uk)
+* [Tom Till](www.tomtill.com) - website sucked, was buggy 
 

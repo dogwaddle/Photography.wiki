@@ -45,6 +45,7 @@ Pet Photography / Boudoir Photography
  There might be a Landscape photographer you love. Perhaps I have never heard of them. But they could also be what I coin a melodramatic landscape photographer. See my notes at bottom of page about this sub genre. One or two I do like though:
 * [Erin Babnik](https://erinbabnik.com/portfolio/moving/) - annoying website though
 * [Killan Schoenberger](http://www.kilianschoenberger.de/)
+* [Alex Noriega](https://www.alexnoriega.com/favorites)
 
 
 **Beautiful Landscapes**
@@ -120,7 +121,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
 * [Colin Prior](https://colinprior.co.uk/colin-prior-biography/)
-
+* [Paul Zizka](https://zizka.ca/)
 
 ### Type C
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel

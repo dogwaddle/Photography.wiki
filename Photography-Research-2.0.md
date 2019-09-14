@@ -11,7 +11,7 @@
    * **Video**
      * Lectures on Digital Photography YouTube Playlist I have
 ### Exposure Triangle
-     * PhotoPills: The Ultimate Guide to Depth of Field
+* PhotoPills: The Ultimate Guide to Depth of Field
 
 # Intermediate
 ## How do I break this down?

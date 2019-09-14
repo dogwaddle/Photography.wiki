@@ -47,6 +47,10 @@ Abstract Photography / Product Photography / Food Photography / Macro Photograph
 ### Explorations
 Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large Format Photography / Black and White Photography / Composite Photography / Drone Photography / Minimalist Photography
 ***
-### Storytelling
+## Storytelling
+### Photo Journalism
+* [Jan Garup](https://jangrarup.photoshelter.com/)
+* [Pete Souza](https://www.petesouza.com/)
+
 ### Exploration
 Travel Photography / Street Photography / Photojournalism / Documentary Photography / Editorial Photography

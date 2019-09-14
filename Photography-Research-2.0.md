@@ -26,7 +26,7 @@
       * National Audubon Society Guide to Landscape Photography(2nd edition) by Tim Fitzharris
       * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski 
     * **Learning Websites** - Dave Morrow Blog / 
-    * **Inspirations** - Ansel Adams / Thomas Heaton / 
+    * **Inspirations** - Ansel Adams / Thomas Heaton / Glenn Ketchum / Galen Rowell / Ben Horne(great website) / Marc Adamus / Rodney Lough Jr / Alexandre Deschaumes / Clyde Butcher(Large Format) / Franco Fontana (Minimalist)
   * Wildlife Photography
     * Bird Photography
       * **Books**

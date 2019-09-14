@@ -1,6 +1,8 @@
 # People
 ## Portrait Photography
-### Classical Portraits(Joey L)
+### Classical Portraits
+* Joey L
+* [Simona Smrckova](https://www.simsfoto.com/)
 ### Pet Photography
 ### Explorations
 Boudoir Photography / Professional Photography(Headshots) / Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography

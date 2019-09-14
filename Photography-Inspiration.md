@@ -62,5 +62,8 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Travel Photography
 * [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
 
+### Street Photography
+* [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
+
 ### Exploration
 Travel Photography / Street Photography / Photojournalism / Documentary Photography / Editorial Photography

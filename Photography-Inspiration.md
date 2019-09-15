@@ -3,6 +3,7 @@
 * [Edward Weston](https://www.wikiwand.com/en/Edward_Weston)
 * [Vittorio Sella](https://www.andrewsmithgallery.com/exhibitions/vittoriosella/amccollection/index.html)
 * [Richard Misrach](https://fraenkelgallery.com/artists/richard-misrach)
+* [History of Photography Taschen](https://www.taschen.com/pages/en/catalogue/photography/all/45405/facts.a_history_of_photography_from_1839_to_the_present.htm)
 
 # People
 ## Portrait Photography

@@ -1,6 +1,8 @@
 ### Historical Photography
 * [Charles Sheeler](http://www.artnet.com/artists/charles-sheeler/)
 * [Edward Weston](https://www.wikiwand.com/en/Edward_Weston)
+* [Vittorio Sella](https://www.andrewsmithgallery.com/exhibitions/vittoriosella/amccollection/index.html)
+* [Richard Misrach](https://fraenkelgallery.com/artists/richard-misrach)
 
 # People
 ## Portrait Photography
@@ -42,6 +44,7 @@ Pet Photography / Boudoir Photography
 
 ### Lifestyle Photography
 * [Ryan Field](https://www.ryanfieldphotography.com/)
+* [Jenny J](http://www.photojj.com/)
 
 ### Explorations
  engagement photography / convention photography / party photography /others? 
@@ -54,7 +57,7 @@ Pet Photography / Boudoir Photography
 * [Paul Wakefield](https://www.paulwakefield.co.uk/home&l=true?expandable=200) - his website was annoying, so this might be wrong category for him
 * [Mark Little John](http://marklittlejohnphotography.com/)
 * [Lars van de Goor](https://larsvandegoor.com/)
-
+* [Moose Peterson]( https://www.moosepeterson.com/)
 ### Landscape Photography
 
 **My Favorites**
@@ -65,6 +68,9 @@ Pet Photography / Boudoir Photography
  * [Clyde Butcher(Large Format)](www.clydebutcher.com)
  * [Franco Fontana (Minimalist)](http://francofontanaphotographer.com/)
  * [Bradford Washburn](https://www.wikiwand.com/en/Bradford_Washburn)
+ * [Peter Dombrovskis]( http://www.peterdombrovskis.com/)
+ * [Eliot Porter](https://www.icp.org/browse/archive/constituents/eliot-porter?all/all/all/all/0)
+
 
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/) / [instagram](https://www.instagram.com/benhornephoto/)
@@ -108,6 +114,9 @@ Pet Photography / Boudoir Photography
 * [Colby Brown](https://www.colbybrownphotography.com)
 * [John Shaw](http://www.johnshawphoto.com/)
 * [Jim Brandenburg](http://www.jimbrandenburg.com/)
+* [Richard du Toit]( https://www.richarddutoit.com/)
+* [Mitsuaki Iwago]( https://www.wikiwand.com/en/Mitsuaki_Iwag%C5%8D)
+* [Michael Poliza]( http://www.michaelpoliza.com/en/page/photography)
 
 **Bird Photography**
 
@@ -118,6 +127,7 @@ Pet Photography / Boudoir Photography
 * [Masashi Wakui](https://www.yellowkorner.com/us-en/artists/masashi-wakui-530.html) - tokyo night photography
 
 ### Architectural Photography
+* [Robert Miller]( https://www.robertmillerphoto.com/)
 
 ### Explorations
 Cityscape Photography / Architectural Photography / Real Estate Photography / Tourism Photography / Seascape Photography
@@ -129,6 +139,9 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 * [Miles Aldridge](http://www.artnet.com/artists/miles-aldridge/) / I Only Want You to Love Me
 * [Ruven Afanador](http://www.ruvenafanador.com/)
 * [Russell James](https://russelljames.com/)
+
+### Microstock Photography
+* [Antonio Guillem](http://antonioguillem.com/)
 
 ### Explorations
 Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
@@ -169,8 +182,21 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Jim Richardson](https://www.jimrichardsonphotography.com/portfolio/C0000QMEHnqXBivo/G0000LHecuxcqYTs)
 * [Raymond Gehman](https://www.raymondgehman.com/)
 * [Anthony Stewart](https://www.natgeofineart.com/photographers/b-anthony-stewart/)
-* 
-
+* [Michael Yamashita](https://www.michaelyamashita.com/)
+* [Norbert Rosing]( https://www.rosing.de/en/)
+* [Kenneth Garrett]( http://kennethgarrett.com/)
+* [Ian Nichols]( http://www.iannicholsphotography.com/)
+* [Sisse Brimberg](https://www.nationalgeographic.com/contributors/b/photographer-sisse-brimberg/)
+* [Karen Kasmauski]( https://www.nationalgeographic.com/contributors/k/photographer-karen-kasmauski/)
+* [Steve Raymer]( https://www.steveraymer.com/)
+* [John Burcham]( https://www.johnburcham.com/)
+* [gilbert M. Grosvenor](https://www.wikiwand.com/en/Gilbert_Melville_Grosvenor)
+* [Mattias Klum](https://www.nationalgeographic.com/contributors/k/photographer-mattias-klum/)
+* [Paul Chesley]( https://www.paulchesley.com/)
+* [Fritz Hoffman]( https://www.fritzhoffmann.com)
+* [Peter Essick]( http://www.peteressick.com/)
+* [Dean Conger](https://www.nationalgeographic.com/contributors/c/photographer-dean-conger/)
+* [David Doubilie](https://www.nationalgeographic.com/contributors/d/photographer-david-doubilet/)
 
 ## Travel Photography
 ### Type A
@@ -179,7 +205,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
 * [Amos Chapple](http://www.amoschapplephoto.com/)
 * [Thomas Prior](https://www.ignant.com/2017/06/26/thomas-priors-realistic-photography/) / [instagram](https://www.instagram.com/thomas_prior/)
-
+* [David Edwards](https://westofthemoongallery.com/David_Edwards.html)
 
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
@@ -204,6 +230,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Matt Stuart](http://www.mattstuart.com/)
 * [John Free](http://www.johnfreephotography.com/)
 * [Louis Faurer](http://www.mocp.org/detail.php?type=related&kv=7100&t=people)
+* [Cartier Bresson](https://www.magnumphotos.com/photographer/henri-cartier-bresson/)
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
@@ -221,12 +248,15 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Robert Frank](https://www.icp.org/browse/archive/constituents/robert-frank?all/all/all/all/0)
 * [Diane Arbus])http://www.artnet.com/artists/diane-arbus/)
 * [William Albert Allard](https://www.williamalbertallard.com/)
+* [Michael Christopher Brown]( https://michaelchristopherbrown.com/)
+* [Paolo Patrizi]( https://www.paolopatrizi.com/)
 
 ### Editorial Photography
 * [Peter Eastway](https://www.petereastway.com/about.html)
 * [Mark Peterson](https://markpetersonpixs.com/)
 * [Nick Fancher](https://www.nickfancher.com/)
 * [Bruce Dale](https://brucedale.com/) - double check, he might also do landscapes
+* [Christopher Chan](https://www.christopherchan.net/)
 
 *** 
 ### Fine Art Photography
@@ -297,3 +327,11 @@ My thoughts on this category? - put thoughts here
 * Kevin Russ
 * [Prajit Ravindran](https://www.lightcameramagic.com/landscapes)
 
+### Photographers to Investigate
+* [Alt Photography](https://www.altphotography.com/portfolio/)
+* [National Geographic Photographer of the Year](https://www.nationalgeographic.com/photography/contests/nature-photographer-of-the-year-2017/enter)
+
+# Non Photography
+### Japanese Painters
+* Ogata Korin
+* Tawaraya Sotatsu

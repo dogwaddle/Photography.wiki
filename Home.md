@@ -7,3 +7,6 @@ List of resources that I'm looking into and will eventually compile into a maste
 
 ## [Beginner Photography](https://github.com/dogwaddle/Photography/wiki/Beginner-Photography)
 Outlining the major components and what is needed to know for Beginner Photography. 
+
+### [Inspiration](https://github.com/dogwaddle/Photography/wiki/Photography-Inspiration) 
+Giant List of Inspirational Photographers. A pretty loose list, some of the photographers I don't like but come recommended. Over time I intended to go through list and write notes on what I think of each photographer.

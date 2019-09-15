@@ -16,6 +16,7 @@
 * [Russell James](https://russelljames.com/)
 * [Marco Grob](https://www.marcogrob.com/)
 * [Nick Fancher](https://www.nickfancher.com/)
+* [Jake Olson](http://www.jakeolsontutorials.com/)
 
 ### Professional Portraitures(Headshots)
 * [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)
@@ -93,6 +94,7 @@ Pet Photography / Boudoir Photography
  * [David Ward](http://www.into-the-light.com)
  * [Mikko Lagerstedt](https://www.mikkolagerstedt.com/galleries) - he verges on going into the type of photography I don't like, but on quick glance there is something I like about his work. 
  * [Dave Morrow](https://photos.davemorrowphotography.com/) - portfolio isn't particularly strong, but I like him a lot as a person. He has a nice blog and Youtube channel. 
+* [Jake Olson](http://www.jakeolsontutorials.com/)
 
 **Astrophotography**
 * [Ben Canales](https://www.thestartrail.com/Starry-Nights/Landscapes)

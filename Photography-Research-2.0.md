@@ -37,7 +37,9 @@
       * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski
       * Mountain Light: In search of the dynamic landscape by Galen Rowell 
       * Developing Vision & Style: A Landscape Photography Masterclass 
-    * **Learning Websites** - Dave Morrow Blog / 
+    * Learning Websites 
+      * Dave Morrow Blog
+      * [How to Photography Mountains](http://www.naturephotographers.net/articles1102/dw1102-1.html)
   * Wildlife Photography
     * Bird Photography
       * **Books**

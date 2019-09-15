@@ -2,6 +2,7 @@ The wiki is where you are going to house all the information you need as you com
 ## [Wiki Table of Contents]()
 
 ### [Beginning](https://github.com/dogwaddle/Photography/wiki/Contents)
+Starting to flesh out the wiki, abstracting to the top. Will eventually cascade and follow the Wiki Table of Contents.
 
 ### [Research](https://github.com/dogwaddle/Photography/wiki/Photography-Research-2.0)
 List of resources that I'm looking into and will eventually compile into a master framework and then use that framework to create the scripts.

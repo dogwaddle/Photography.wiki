@@ -34,7 +34,7 @@
       * Landscape Photography by Tim Fitzharris
       * Landscape Photography Workflow using Lightroom and Photoshop by Matt Kloskowski
       * Mountain Light: In search of the dynamic landscape by Galen Rowell 
-    
+      * Developing Vision & Style: A Landscape Photography Masterclass 
     * **Learning Websites** - Dave Morrow Blog / 
   * Wildlife Photography
     * Bird Photography
@@ -64,8 +64,9 @@
           * Essential Elements of Portrait Photography by Bill Israelson
           * Portrait Photography by Mark Cleghorn
           * Lighting, Posing and Retouching for Digital Portrait Photographers
-      * Posing
-        * **Books**
+          * Picture Perfect Practice: A Self-Training Guide to Mastering the Challenges
+      * **Posing**
+        * Books
           * Professional Posing Techniques for Wedding and Portrait Photographers
           * Posing Techniques for Location Portrait Photography
           * 500 Poses for Photographing Women: A Visual Sourcebook for Portrait Photographers

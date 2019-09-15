@@ -231,6 +231,7 @@ Digital Wedding Photographers
 * The Complete Photographer by Tom Ang
 * The Moment it Clicks: Photography Secrets From One of the World’s Top Shooters – Joe McNally
 * Creative Black and White – Harold Davis
+* 
 ***
 ### People
   * Portrait Photography

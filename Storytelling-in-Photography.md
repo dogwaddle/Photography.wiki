@@ -8,7 +8,8 @@
 
 ### Storytelling on a Deeper Level
 * Storytelling through Composition
-  * Diagonal Lines = dangerous, ect
+  * Look at my Composition Books 
+  * Visual Design by Bruce Block - add to research list
 * Storytelling through Metaphors
 * Storytelling through Icongraphy
   * Icons - define

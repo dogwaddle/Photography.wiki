@@ -176,12 +176,19 @@ Digital Wedding Photographers
   * Storytelling with Photographs: How to create a Photo Essay - Anne Darling
 
 ### Improving Photography
-* **Books**
-  * The Visual Toolbox: 60 Lessons for Stronger Photographs(Voices that Matter)
-  * Advancing Your Photography: A Handbook for Creating Photos You’ll Love
-  * The Photographers Coach: Helping you achieve success in your photography Improve your Photography
-  * How to Grow as a Photographer by Tony Luna
-  * Michael Freeman’s 101 Top Digital Photography Tips - not sure if this is any good, but I might find some good tips, you never know
+* **General**
+  * Books
+    * The Visual Toolbox: 60 Lessons for Stronger Photographs(Voices that Matter)
+    * Advancing Your Photography: A Handbook for Creating Photos You’ll Love
+    * The Photographers Coach: Helping you achieve success in your photography Improve your Photography
+    * How to Grow as a Photographer by Tony Luna
+    * Michael Freeman’s 101 Top Digital Photography Tips - not sure if this is any good, but I might find some good tips, you never know
+    * Photography: Complete Guide To Taking Stunning, Beautiful Pictures by Nicole Woods
+
+* **Creativity**
+  * Books
+    * Photography as Meditation: Tap Into the Source of Your Creativity by Torsten Andreas Hoffmann 
+    * The Tao of Photography by Tom Ang
 
 ### Framing & Printing
 * **Books**

@@ -1,23 +1,24 @@
 # Basic
 ### Understanding Photography
-* **Books**
+* Books
   * Camera: A History of Photography from Daguerreotype to Digital – Todd Gustavson
-
+  * The Photo Book by Phaidon Press Limited
+  * In Our Time: World as Seen by Magnum Photographers
 ### Beginner Specific
-   * **Books**
+   * Books
      * Digital Photography: An Introduction, 5th Edition by Tom Ang
      * Fundementals of Photography by Tom Ang
      * How to Photograph Absolutely Everything: Successful Pictures From Your Digital Camera by Tom Ang
      * 
 ### General
-   * **Books**
+   * Books
      * How to Photography Absolutely Everything by Tom Ang
      * Camera & Craft: Learning the Technical Art of Digital Photography by Andy Batt
      * Digital Photography 1-5 by Scott Kelby
      * LIFE Guide to Digital Photography by Joe McNally
      * Complete Digital Photography by Ian Farrell
      * The Photographer’s Handbook by Michael Freeman
-   * **Video**
+   * Video
      * Lectures on Digital Photography YouTube Playlist I have
 ### Exposure Triangle
 * PhotoPills: The Ultimate Guide to Depth of Field
@@ -186,6 +187,8 @@ Digital Wedding Photographers
     * How to Grow as a Photographer by Tony Luna
     * Michael Freeman’s 101 Top Digital Photography Tips - not sure if this is any good, but I might find some good tips, you never know
     * Photography: Complete Guide To Taking Stunning, Beautiful Pictures by Nicole Woods
+    * On Photography by Susan Sontag
+    * Henri Cartier-Bresson: The Mind's Eye: Writings on Photography and Photographers
 
 * **Creativity**
    * Books
@@ -202,6 +205,12 @@ Digital Wedding Photographers
   * Digital Cinematography: Fundamental, Tools, Techniques, and Workflows
   * Digital Cinematography by David Stump
 
+### Analog Photography
+* Books
+  * The Print by Ansel Adams
+  * The Negative by Ansel Adams
+  * The Camera by Ansel Adams
+  
 ***
 # Post Processing
 ### General

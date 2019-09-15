@@ -1,3 +1,7 @@
+### Historical Photography
+* [Charles Sheeler](http://www.artnet.com/artists/charles-sheeler/)
+
+
 # People
 ## Portrait Photography
 ### Classical Portraits
@@ -149,6 +153,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Todd Hido](http://www.toddhido.com/) / House Hunting
 * [Victoria Sambunaris](https://www.victoriasambunaris.com/f3fp0hn2uo40muigm435lklfjqoi0n) / [instagram](https://www.instagram.com/victoriasambunaris/) / Taxonomy of a Landscape
 * [Alec Sloth](https://alecsoth.com/photography/) / Sleeping by the Mississippi 
+* [Bryan Schutmaat](http://www.bryanschutmaat.com/) - I like his work a lot 
 
 ### Editorial Photography
 * [Peter Eastway](https://www.petereastway.com/about.html)

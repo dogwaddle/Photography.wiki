@@ -10,6 +10,9 @@
 * [Chris Orwig](https://chrisorwig.com/) / The Creative Fight
 * [Bruce Percy](https://www.brucepercy.co.uk/portraiture)
 * [Bryan Schutmaat](http://www.bryanschutmaat.com/portraits) - need to look more into him, he may be more documentary 
+* [Ruven Afanador](http://www.ruvenafanador.com/)
+* [Planton Photo](http://www.platonphoto.com/) - also does documentary work
+* [Annie Leibovitz](https://www.wikiwand.com/en/Annie_Leibovitz)
 
 ### Professional Portraitures(Headshots)
 * [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)
@@ -20,6 +23,8 @@ Pet Photography / Boudoir Photography
 ## Event Photography
 ### Concert Photographer
 * [Ryan Johnston](https://ryanjohnstonco.squarespace.com/)
+### Wedding Photography
+* [Ben Goode](https://www.bengoode.com/)
 
 ### Explorations
  Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography
@@ -88,6 +93,7 @@ Pet Photography / Boudoir Photography
 ### Urban Landscapes
 * [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
 * [Olivo Barbieri](http://www.olivobarbieri.it/) / Ersatz Lights
+* [Scott Conarroe](http://scottconarroe.com/indexBRBS.html)
 
 ### Architectural Photography
 
@@ -99,6 +105,7 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 ### Things
 ### Fashion Photography
 * [Miles Aldridge](http://www.artnet.com/artists/miles-aldridge/) / I Only Want You to Love Me
+* [Ruven Afanador](http://www.ruvenafanador.com/)
 
 ### Explorations
 Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
@@ -120,6 +127,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Jan Garup](https://jangrarup.photoshelter.com/)
 * [Pete Souza](https://www.petesouza.com/) 
 * [George Steinmetz](https://georgesteinmetz.com/)
+* [James Nachtwey](http://www.jamesnachtwey.com/)
 
 ## Travel Photography
 ### Type A
@@ -127,12 +135,14 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [David duChemin](https://davidduchemin.com/) / The Soul of the Camera: The Photographer's Place in Picture-Making
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
 * [Amos Chapple](http://www.amoschapplephoto.com/)
+* [Thomas Prior](https://www.ignant.com/2017/06/26/thomas-priors-realistic-photography/) / [instagram](https://www.instagram.com/thomas_prior/)
 
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
 * [Colin Prior](https://colinprior.co.uk/colin-prior-biography/)
 * [Paul Zizka](https://zizka.ca/)
 * [Benjamin Hardman](https://benjaminhardman.com/nkf1ucwq0i8hm621kpe7khfj8t9s5j)
+* [Jimmy Chin](https://jimmychin.com/)
 
 ### Type C
 * [Matt Donovan](https://www.itsworthashot.com/) - landscape and travel
@@ -146,6 +156,8 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 ### Street Photography
 * [Fred Herzog](https://www.equinoxgallery.com/artists/portfolio/fred-herzog) / Modern Color
 * [Langdon Clay](https://langdonclay.com/) / Cars
+* [Fan Ho](https://fanho-forgetmenot.com/)
+* [Matt Stuart](http://www.mattstuart.com/)
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
@@ -154,6 +166,8 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Victoria Sambunaris](https://www.victoriasambunaris.com/f3fp0hn2uo40muigm435lklfjqoi0n) / [instagram](https://www.instagram.com/victoriasambunaris/) / Taxonomy of a Landscape
 * [Alec Sloth](https://alecsoth.com/photography/) / Sleeping by the Mississippi 
 * [Bryan Schutmaat](http://www.bryanschutmaat.com/) - I like his work a lot 
+* [Greg Girard](http://www.greggirard.com/) 
+* [Roger Ballen](https://www.rogerballen.com/)
 
 ### Editorial Photography
 * [Peter Eastway](https://www.petereastway.com/about.html)
@@ -165,6 +179,12 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Peter Bialobrezeski](https://www.bialobrzeski.net/) / Lost in Translation
 * [Larry Sultan](http://larrysultan.com/) / The Valley
 * [Hiroshi Sugimoto](https://www.sugimotohiroshi.com/)
+* [Nobuyoshi Araki](https://www.takaishiigallery.com/en/archives/6063/)
+* [Gregory Crewdson](https://gagosian.com/artists/gregory-crewdson/)
+* [David Yarrow](https://davidyarrow.photography/)
+* [Roger Ballen](https://www.rogerballen.com/)
+* [Todd Hido](http://www.toddhido.com/) - 
+* [Alexey Titarenko](http://www.alexeytitarenko.com/)
 
 ### Uncategorized
 * [Andreas Tschersich](http://www.tschersich.ch/) / Peripher

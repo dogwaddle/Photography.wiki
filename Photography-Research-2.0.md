@@ -16,6 +16,7 @@
      * Digital Photography 1-5 by Scott Kelby
      * LIFE Guide to Digital Photography by Joe McNally
      * Complete Digital Photography by Ian Farrell
+     * The Photographer’s Handbook by Michael Freeman
    * **Video**
      * Lectures on Digital Photography YouTube Playlist I have
 ### Exposure Triangle

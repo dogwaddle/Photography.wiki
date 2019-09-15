@@ -13,6 +13,9 @@
 * [Ruven Afanador](http://www.ruvenafanador.com/)
 * [Planton Photo](http://www.platonphoto.com/) - also does documentary work
 * [Annie Leibovitz](https://www.wikiwand.com/en/Annie_Leibovitz)
+* [Russell James](https://russelljames.com/)
+* [Marco Grob](https://www.marcogrob.com/)
+* [Nick Fancher](https://www.nickfancher.com/)
 
 ### Professional Portraitures(Headshots)
 * [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)
@@ -25,9 +28,22 @@ Pet Photography / Boudoir Photography
 * [Ryan Johnston](https://ryanjohnstonco.squarespace.com/)
 ### Wedding Photography
 * [Ben Goode](https://www.bengoode.com/)
+* [Tony Hoffer](https://hofferphotography.com/)
+* [Sam Hurd](https://www.samhurdphotography.com/)
+
+### Sports Photography
+* [Darren Heath](https://www.darrenheath.com/) - F1 photographer
+
+## Group Photography
+### Family Photography
+* [Lisa Holloway](http://ljhollowayphotography.com/)
+
+### Lifestyle Photography
+* [Ryan Field](https://www.ryanfieldphotography.com/)
 
 ### Explorations
- Family Photography / lifestyle photography / engagement photography / wedding photography / convention photography / party photography /others? / sports photography
+ engagement photography / convention photography / party photography /others? 
+
 ***
 # Places
 ## Nature Photography
@@ -35,7 +51,7 @@ Pet Photography / Boudoir Photography
 * [Jack Dykinga](https://www.dykinga.com/browse)
 * [Paul Wakefield](https://www.paulwakefield.co.uk/home&l=true?expandable=200) - his website was annoying, so this might be wrong category for him
 * [Mark Little John](http://marklittlejohnphotography.com/)
-
+* [Lars van de Goor](https://larsvandegoor.com/)
 
 ### Landscape Photography
 
@@ -87,6 +103,7 @@ Pet Photography / Boudoir Photography
 * [Art Wolfe](https://artwolfe.com/showcase/) / [instagram](https://www.instagram.com/artwolfe/) / Photographs from the Edge
 * [Colby Brown](https://www.colbybrownphotography.com)
 * [John Shaw](http://www.johnshawphoto.com/)
+* [Jim Brandenburg](http://www.jimbrandenburg.com/)
 
 **Bird Photography**
 
@@ -94,6 +111,7 @@ Pet Photography / Boudoir Photography
 * [Lewis Baltz](https://www.icp.org/browse/archive/constituents/lewis-baltz?all/all/all/all/0) / The New Industrial Parks
 * [Olivo Barbieri](http://www.olivobarbieri.it/) / Ersatz Lights
 * [Scott Conarroe](http://scottconarroe.com/indexBRBS.html)
+* [Masashi Wakui](https://www.yellowkorner.com/us-en/artists/masashi-wakui-530.html) - tokyo night photography
 
 ### Architectural Photography
 
@@ -106,6 +124,7 @@ Cityscape Photography / Architectural Photography / Real Estate Photography / To
 ### Fashion Photography
 * [Miles Aldridge](http://www.artnet.com/artists/miles-aldridge/) / I Only Want You to Love Me
 * [Ruven Afanador](http://www.ruvenafanador.com/)
+* [Russell James](https://russelljames.com/)
 
 ### Explorations
 Abstract Photography / Product Photography / Food Photography / Macro Photography / Still Life Photography 
@@ -128,6 +147,8 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Pete Souza](https://www.petesouza.com/) 
 * [George Steinmetz](https://georgesteinmetz.com/)
 * [James Nachtwey](http://www.jamesnachtwey.com/)
+* [Martin Parr](https://www.martinparr.com/) - also documentary photographer
+* [Jim Richardson](https://www.jimrichardsonphotography.com/portfolio/C0000QMEHnqXBivo/G0000LHecuxcqYTs)
 
 ## Travel Photography
 ### Type A
@@ -158,6 +179,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Langdon Clay](https://langdonclay.com/) / Cars
 * [Fan Ho](https://fanho-forgetmenot.com/)
 * [Matt Stuart](http://www.mattstuart.com/)
+* [John Free](http://www.johnfreephotography.com/)
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
@@ -168,9 +190,15 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Bryan Schutmaat](http://www.bryanschutmaat.com/) - I like his work a lot 
 * [Greg Girard](http://www.greggirard.com/) 
 * [Roger Ballen](https://www.rogerballen.com/)
+* [Sam Abell](http://samabell.com/) 
+* [Sally Mann](https://www.sallymann.com/) - love her, does she belong elsewhere?
+* [Joe McNally](https://portfolio.joemcnally.com/index)
+* [Wayne Lawrence](http://waynelawrenceonline.com/)
 
 ### Editorial Photography
 * [Peter Eastway](https://www.petereastway.com/about.html)
+* [Mark Peterson](https://markpetersonpixs.com/)
+* [Nick Fancher](https://www.nickfancher.com/)
 
 *** 
 ### Fine Art Photography
@@ -185,10 +213,13 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Roger Ballen](https://www.rogerballen.com/)
 * [Todd Hido](http://www.toddhido.com/) - 
 * [Alexey Titarenko](http://www.alexeytitarenko.com/)
+* [Stephen Wilkes](https://stephenwilkes.com/)
 
 ### Uncategorized
 * [Andreas Tschersich](http://www.tschersich.ch/) / Peripher
 * [Dave Brosha](https://davebrosha.com/)
+* [Nikyta Gaia](https://www.nikytagaiaphotography.com/) - Horror photography
+* [Hedi Slimane](https://www.hedislimane.com/diary/)
 
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)

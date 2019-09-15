@@ -186,9 +186,9 @@ Digital Wedding Photographers
     * Photography: Complete Guide To Taking Stunning, Beautiful Pictures by Nicole Woods
 
 * **Creativity**
-  * Books
-    * Photography as Meditation: Tap Into the Source of Your Creativity by Torsten Andreas Hoffmann 
-    * The Tao of Photography by Tom Ang
+   * Books
+     * Photography as Meditation: Tap Into the Source of Your Creativity by Torsten Andreas Hoffmann 
+     * The Tao of Photography by Tom Ang
 
 ### Framing & Printing
 * **Books**

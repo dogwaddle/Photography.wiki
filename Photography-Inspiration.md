@@ -1,6 +1,6 @@
 ### Historical Photography
 * [Charles Sheeler](http://www.artnet.com/artists/charles-sheeler/)
-
+* [Edward Weston](https://www.wikiwand.com/en/Edward_Weston)
 
 # People
 ## Portrait Photography
@@ -17,6 +17,7 @@
 * [Marco Grob](https://www.marcogrob.com/)
 * [Nick Fancher](https://www.nickfancher.com/)
 * [Jake Olson](http://www.jakeolsontutorials.com/)
+* [Diane Arbus])http://www.artnet.com/artists/diane-arbus/)
 
 ### Professional Portraitures(Headshots)
 * [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)
@@ -63,6 +64,7 @@ Pet Photography / Boudoir Photography
 **Long time Photographers**
  * [Clyde Butcher(Large Format)](www.clydebutcher.com)
  * [Franco Fontana (Minimalist)](http://francofontanaphotographer.com/)
+ * [Bradford Washburn](https://www.wikiwand.com/en/Bradford_Washburn)
 
 **Beauty in the Detail**
  * [Ben Horne(great website)](https://www.benhorne.com/) / [instagram](https://www.instagram.com/benhornephoto/)
@@ -152,6 +154,24 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Martin Parr](https://www.martinparr.com/) - also documentary photographer
 * [Jim Richardson](https://www.jimrichardsonphotography.com/portfolio/C0000QMEHnqXBivo/G0000LHecuxcqYTs)
 
+### National Geographic Photographers
+* [Winfield Parks](https://www.wikiwand.com/en/Winfield_Parks)
+* [James P. Blair](http://thephotosociety.org/member/james-p-blair/)
+* [James Stanfield](https://www.nationalgeographic.com/contributors/s/photographer-james-stanfield/)
+* [Annie Griffiths](https://www.anniegriffiths.com/about/index)
+* [Melissa Farlow](https://olsonfarlow.com/portfolio/melissa-farlow)
+* [Alison Wright](https://alisonwright.com/)
+* [Jodi Cobb](https://www.nationalgeographic.com/contributors/c/photographer-jodi-cobb/)
+* [Bill Curtsinger](https://www.nationalgeographic.com/contributors/c/photographer-bill-curtsinger/)
+* [Michael Nichols](https://www.nationalgeographic.com/contributors/n/photographer-michael-nichols/)
+* [Phil Schermeister](http://www.schermeisterphotography.com/)
+* [Michael Melford](https://michaelmelford.com/)
+* [Jim Richardson](https://www.jimrichardsonphotography.com/portfolio/C0000QMEHnqXBivo/G0000LHecuxcqYTs)
+* [Raymond Gehman](https://www.raymondgehman.com/)
+* [Anthony Stewart](https://www.natgeofineart.com/photographers/b-anthony-stewart/)
+* 
+
+
 ## Travel Photography
 ### Type A
 * [Michael Kenna](http://www.michaelkenna.net/index2.php) / [instagram](https://www.instagram.com/michaelkennaphotography/) / Rouge
@@ -159,6 +179,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Steve McCurry](https://www.stevemccurry.com/) / On Reading
 * [Amos Chapple](http://www.amoschapplephoto.com/)
 * [Thomas Prior](https://www.ignant.com/2017/06/26/thomas-priors-realistic-photography/) / [instagram](https://www.instagram.com/thomas_prior/)
+
 
 ### Type B
 * [Alex Buisse](https://www.alexbuisse.com/Portfolio/Main-Portfolio/1)
@@ -182,6 +203,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Fan Ho](https://fanho-forgetmenot.com/)
 * [Matt Stuart](http://www.mattstuart.com/)
 * [John Free](http://www.johnfreephotography.com/)
+* [Louis Faurer](http://www.mocp.org/detail.php?type=related&kv=7100&t=people)
 
 ### Documentary Photography 
 * [Gred Ludwig](https://www.gerdludwig.com/) / Sleeping Cars
@@ -196,11 +218,15 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Sally Mann](https://www.sallymann.com/) - love her, does she belong elsewhere?
 * [Joe McNally](https://portfolio.joemcnally.com/index)
 * [Wayne Lawrence](http://waynelawrenceonline.com/)
+* [Robert Frank](https://www.icp.org/browse/archive/constituents/robert-frank?all/all/all/all/0)
+* [Diane Arbus])http://www.artnet.com/artists/diane-arbus/)
+* [William Albert Allard](https://www.williamalbertallard.com/)
 
 ### Editorial Photography
 * [Peter Eastway](https://www.petereastway.com/about.html)
 * [Mark Peterson](https://markpetersonpixs.com/)
 * [Nick Fancher](https://www.nickfancher.com/)
+* [Bruce Dale](https://brucedale.com/) - double check, he might also do landscapes
 
 *** 
 ### Fine Art Photography
@@ -216,6 +242,8 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 * [Todd Hido](http://www.toddhido.com/) - 
 * [Alexey Titarenko](http://www.alexeytitarenko.com/)
 * [Stephen Wilkes](https://stephenwilkes.com/)
+* [Richard Pousette-Dart](http://www.artnet.com/artists/richard-pousette-dart/)
+* [Phil Schermeister](http://www.schermeisterphotography.com/)
 
 ### Uncategorized
 * [Andreas Tschersich](http://www.tschersich.ch/) / Peripher
@@ -225,6 +253,7 @@ Infared Photography / Time-Lapse Photography / Long Exposure Photography / Large
 
 ### Youtubers
 * [Nigel Danson](https://www.youtube.com/channel/UCkJld-AoXurbT2jDnfM8qiA)
+* [Mads Peters Iverson](https://www.youtube.com/channel/UCrWU2BpF6zvRFnkYHDDYHDg)
 
 ### Folks From Reddits
 * [ph0tora](www.rportelli.com)

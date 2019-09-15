@@ -19,7 +19,7 @@
 * [Marco Grob](https://www.marcogrob.com/)
 * [Nick Fancher](https://www.nickfancher.com/)
 * [Jake Olson](http://www.jakeolsontutorials.com/)
-* [Diane Arbus])http://www.artnet.com/artists/diane-arbus/)
+* [Diane Arbus](http://www.artnet.com/artists/diane-arbus/)
 
 ### Professional Portraitures(Headshots)
 * [Daniel Everitt](https://www.everlockphotography.com/Portraiture/)

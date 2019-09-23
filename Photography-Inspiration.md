@@ -311,7 +311,7 @@ My thoughts on this category? - put thoughts here
  * [Ted Gore](http://www.tedgorecreative.com/recentwork)  
  * [Jarod Castaing](https://www.jarrodcastaing.com/gallery) 
  * [Ryan Dyar](https://www.ryandyar.com/) 
- * [Stefan Hefele](http://www.stefan-hefele.de/en/) 
+ * [Stefan Hefele](http://www.stefan-hefele.de/en/) - need to move him back over. He actually has fantastic work artistically. He is subtle on not just melodramatic but he doesn't tell any stories.
  * [Miles Morgan](https://500px.com/milesmorganphotography) 
  * [Luke Tscharke](https://luketscharke.com/product-category/gallery/) 
  * [Chip Phillips](https://www.chipphillipsphotography.com/) 
